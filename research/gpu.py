@@ -18,6 +18,7 @@ from pathlib import Path
 
 import numpy as np
 
+FUNCTION = getattr(ctypes, "WINFUNCTYPE", ctypes.CFUNCTYPE)  # `half` also serves on systems that have no DirectML
 SYSTEM = Path(os.environ.get("SystemRoot", r"C:\Windows")) / "System32"
 VERSION = 17
 # place of each function in the table returned by the library (onnxruntime_c_api.h)
@@ -29,7 +30,7 @@ PLACES = {
 
 
 class Base(ctypes.Structure):
-    _fields_ = [("get", ctypes.WINFUNCTYPE(POINTER(c_void_p), ctypes.c_uint32)), ("version", ctypes.WINFUNCTYPE(c_char_p))]
+    _fields_ = [("get", FUNCTION(POINTER(c_void_p), ctypes.c_uint32)), ("version", FUNCTION(c_char_p))]
 
 
 class Network:
@@ -58,14 +59,14 @@ class Network:
         self.names = [(c_char_p * 1)(name.value) for name in names]
 
     def call(self, name: str, *arguments) -> None:
-        self.check(ctypes.WINFUNCTYPE(c_void_p, *(type(a) if not isinstance(a, type(byref(c_int()))) else c_void_p for a in arguments))(self.table[PLACES[name]])(*arguments))
+        self.check(FUNCTION(c_void_p, *(type(a) if not isinstance(a, type(byref(c_int()))) else c_void_p for a in arguments))(self.table[PLACES[name]])(*arguments))
 
     def release(self, name: str, thing) -> None:
-        ctypes.WINFUNCTYPE(None, c_void_p)(self.table[PLACES[name]])(thing)
+        FUNCTION(None, c_void_p)(self.table[PLACES[name]])(thing)
 
     def check(self, status) -> None:
         if status:
-            message = ctypes.WINFUNCTYPE(c_char_p, c_void_p)(self.table[PLACES["message"]])(status)
+            message = FUNCTION(c_char_p, c_void_p)(self.table[PLACES["message"]])(status)
             self.release("free_status", status)
             raise OSError(message.decode("utf-8", "replace"))
 

@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import numpy as np
-from fastapi import FastAPI, HTTPException, Query, Request, WebSocket, WebSocketDisconnect
+from fastapi import Depends, FastAPI, HTTPException, Query, Request, WebSocket, WebSocketDisconnect
 from fastapi.responses import StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -35,6 +35,12 @@ def from_this_page(headers) -> bool:
     return origin is None or urlsplit(origin).netloc == headers.get("host")
 
 
+def ours(request: Request) -> None:
+    """Who asks is checked before what is asked."""
+    if not from_this_page(request.headers):
+        raise HTTPException(403)
+
+
 def message(kind: str, **content) -> str:
     rounded = {key: round(value, 3) if isinstance(value, float) else value for key, value in content.items()}
     return json.dumps({"type": kind, **rounded})
@@ -58,19 +64,19 @@ class Voice(BaseModel):
     heard: list[str] = Field([], max_length=2_000)
 
 
-@app.post("/api/taught")
-def teach(voice: Voice, request: Request):
+@app.post("/api/taught", dependencies=[Depends(ours)])
+def teach(voice: Voice):
     """Learn a voice from windows that were just scored. The answer is the list of the voices taught."""
-    return change(request, lambda: taught.teach(voice.name, voice.machine, voice.heard, voice.seconds))
+    return change(lambda: taught.teach(voice.name, voice.machine, voice.heard, voice.seconds))
 
 
-@app.post("/api/taught/forget")
-def forget(voice: Voice, request: Request):
-    return change(request, lambda: taught.forget(voice.name, voice.machine))
+@app.post("/api/taught/forget", dependencies=[Depends(ours)])
+def forget(voice: Voice):
+    return change(lambda: taught.forget(voice.name, voice.machine))
 
 
-def change(request: Request, step) -> list[dict]:
-    if not from_this_page(request.headers) or taught is None:
+def change(step) -> list[dict]:
+    if taught is None:
         raise HTTPException(403)
     try:
         step()
@@ -97,8 +103,8 @@ class Lesson(BaseModel):
     over: bool = False
 
 
-@app.post("/api/lesson")
-def change_lesson(asked: Lesson, request: Request):
+@app.post("/api/lesson", dependencies=[Depends(ours)])
+def change_lesson(asked: Lesson):
     """The answer is the lesson as it is now, and the list of the voices taught."""
     current = learning
     if current is None:
@@ -110,15 +116,13 @@ def change_lesson(asked: Lesson, request: Request):
         if asked.name is not None or asked.voice is not None:
             current.change(asked.name, asked.voice)
 
-    voices = change(request, step)
+    voices = change(step)
     return {"lesson": stream.progress(current, detector), "taught": voices}
 
 
-@app.post("/api/recording")
+@app.post("/api/recording", dependencies=[Depends(ours)])
 async def recording(request: Request, suffix: str = Query("", pattern=r"^(\.[A-Za-z0-9]{1,7})?$"), learn: str | None = Query(None, min_length=1, max_length=60)):
     """The body is the file itself. The answer is one JSON message per line, sent as the analysis advances. With `learn`, the machine that speaks is learnt under this name."""
-    if not from_this_page(request.headers):
-        raise HTTPException(403)
     with tempfile.TemporaryDirectory(prefix="voicecheck-") as folder:
         path = Path(folder) / f"sound{suffix}"
         size = 0

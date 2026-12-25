@@ -388,9 +388,9 @@ def test_reading_a_piece_of_a_remote_file():
     random = np.random.default_rng(4)
     sounds = [random.integers(0, 256, 50_000, dtype=np.uint8).tobytes() for _ in range(6)]
     table = arrow.table({"path": [f"clip-{i}" for i in range(6)], "audio": sounds})
-    for form, packed in (("snappy", True), ("none", False)):
-        file = io.BytesIO()
-        parquet.write_table(table, file, row_group_size=3, compression=form, dictionary_pagesize_limit=1 << 28, use_dictionary=packed)
+    for form, packed, listed, pages in (("snappy", True, True, "1.0"), ("none", False, False, "1.0"), ("none", False, False, "2.0"), ("snappy", True, False, "2.0")):
+        file, plain = io.BytesIO(), {} if listed else {"column_encoding": "PLAIN"}
+        parquet.write_table(table, file, row_group_size=3, compression=form, dictionary_pagesize_limit=1 << 28, use_dictionary=listed, data_page_version=pages, **plain)
         groups = parquet.ParquetFile(file).metadata
         for group in (0, 1):
             names, audio = begin(groups.row_group(group).column(0)), begin(groups.row_group(group).column(1))
@@ -431,7 +431,10 @@ def test_codecs_of_calls_keep_the_voice_in_place():
     def loud(x):
         return np.log((x[:64000].astype(float).reshape(-1, 320) ** 2).mean(1) + 100)
 
-    for name in ("libopencore_amrnb", "aac", "sbc"):
+    known = subprocess.run(["ffmpeg", "-hide_banner", "-encoders"], capture_output=True, text=True).stdout.split()
+    codecs = [name for name in ("libopencore_amrnb", "aac", "sbc") if name in known]  # some systems leave out the first one
+    assert len(codecs) >= 2
+    for name in codecs:
         changed = conditions.call(windows, name, np.random.default_rng(0))
         assert changed.shape == windows.shape and (changed != windows).any()
         assert min(np.corrcoef(loud(a), loud(b))[0, 1] for a, b in zip(windows, changed)) > 0.85, name

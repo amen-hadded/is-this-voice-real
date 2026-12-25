@@ -180,7 +180,8 @@ def members(data: bytes) -> list[tuple[str, bytes]]:
 
 
 def sound(row: dict) -> Path:
-    return FOLDER / "clips" / f"{row['collection']} {zlib.crc32(f'{row["path"]} {row["start"]}'.encode()):08x}.flac"
+    place = zlib.crc32(f"{row['path']} {row['start']}".encode())
+    return FOLDER / "clips" / f"{row['collection']} {place:08x}.flac"
 
 
 def take(web: Web, row: dict) -> np.ndarray:

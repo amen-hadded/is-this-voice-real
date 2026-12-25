@@ -1,13 +1,16 @@
 name: Models
 
 # XL and Max are too heavy for the repository. This puts them together again from the public networks and from the
-# decisions in voicecheck/models, checks that they give the scores of the study, and publishes them:
+# decisions in voicecheck/models, and checks that they give the scores of the study.
+#
+# Started by hand, from the page "Actions", it stops there and shows their sizes and their fingerprints. These go into
+# voicecheck/models/release.json, for `python start.py --download`. A tag then builds the same files again, and
+# publishes them only if they are, to the last bit, the ones that the application expects:
 #
 #     git tag models-1 && git push origin models-1
-#
-# Their sizes and fingerprints then go into voicecheck/models/release.json, for `python start.py --download`.
 
 on:
+  workflow_dispatch:
   push:
     tags: ["models-*"]
 
@@ -30,11 +33,19 @@ jobs:
       - run: python tools/build_large.py max --download
       - name: Check the scores, and the parts of the study that need PyTorch
         run: python -m pytest -rs
+      - name: They must be the files that the application expects
+        run: |
+          cd ~/voicecheck-data/models
+          sha256sum max.onnx xl.onnx | tee SHA256SUMS
+          stat --format "%s  %n" max.onnx xl.onnx | tee sizes
+          expected="$GITHUB_WORKSPACE/voicecheck/models/release.json"
+          jq -r '.files | to_entries[] | "\(.value.bytes)  \(.key).onnx"' "$expected" | diff - sizes
+          jq -r '.files | to_entries[] | "\(.value.sha256)  \(.key).onnx"' "$expected" | sha256sum --check
       - name: Publish
+        if: github.ref_type == 'tag'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           cd ~/voicecheck-data/models
-          sha256sum max.onnx xl.onnx | tee SHA256SUMS
           gh release create "$GITHUB_REF_NAME" max.onnx xl.onnx SHA256SUMS --repo "$GITHUB_REPOSITORY" \
             --title "Max and XL, ready to use" --notes-file "$GITHUB_WORKSPACE/.github/models.md"

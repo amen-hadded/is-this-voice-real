@@ -42,7 +42,9 @@ def header(data: bytes, i: int = 0) -> tuple[dict, int]:
         else:
             field, i = number(data, i)
             field = field >> 1 ^ -(field & 1)
-        if kind in (4, 5, 6):
+        if kind in (1, 2):
+            found[field] = kind == 1
+        elif kind in (4, 5, 6):
             value, i = number(data, i)
             found[field] = value >> 1 ^ -(value & 1)
         elif kind == 8:
@@ -50,7 +52,7 @@ def header(data: bytes, i: int = 0) -> tuple[dict, int]:
             i += size
         elif kind == 12:
             found[field], i = header(data, i)
-        elif kind not in (1, 2):
+        else:
             raise ValueError(f"unexpected field of type {kind}")
     return found, i + 1
 
@@ -91,9 +93,11 @@ def first(data: bytes, count: int = 1, packed: bool = True) -> list[bytes]:
     """The first texts or files of the page that starts here. The last one may be cut."""
     about, i = header(data)
     page, found = data[i : i + about[3]], []
-    page = expand(page) if packed else page
     # a page of data starts with a list that says which values are there; a dictionary has none
-    i = 0 if about[1] == 2 else 4 + struct.unpack_from("<I", page)[0]
+    if about[1] == 3:  # second kind of page: the size of this list is in the header, and the list is never compressed
+        page, packed = page[about[8][5] + about[8][6] :], packed and about[8].get(7, True)
+    page = expand(page) if packed else page
+    i = 4 + struct.unpack_from("<I", page)[0] if about[1] == 0 else 0
     while i + 4 <= len(page) and len(found) < count:
         size = struct.unpack_from("<I", page, i)[0]
         found.append(page[i + 4 : i + 4 + size])

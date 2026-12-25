@@ -382,6 +382,7 @@ def test_what_the_page_sends_is_checked(client):
     for path in ("/api/taught", "/api/taught/forget"):
         assert client.post(path, json=lesson, headers={"origin": "https://example.org"}).status_code == 403
         assert client.post(path, content=json.dumps(lesson), headers={"origin": "null"}).status_code == 403
+        assert client.post(path, json={}, headers={"origin": "https://example.org"}).status_code == 403  # who asks comes before what is asked
     assert client.get("/api/about").json()["taught"] == []
 
 
