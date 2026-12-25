@@ -1,0 +1,28 @@
+{
+  "name": "XL",
+  "source": "https://huggingface.co/onnx-community/wav2vec2-xls-r-300m-ONNX",
+  "license": "Apache-2.0",
+  "note": "the first layers of XLS-R 300M, with decisions trained in this project, partly on clips that exclude commercial use; see docs/REPORT.md",
+  "samples": 64600,
+  "real_above": 0.58,
+  "synthetic_below": -0.64,
+  "maybe": [0.08, -0.07],
+  "early": [
+    [1, 1.1, -2.35, 0.42, -1.93],
+    [2, 0.84, -1.43, 0.27, -0.74],
+    [3, 0.64, -0.87, 0.12, -0.26],
+    [6, 0.58, -0.64, 0.08, -0.07]
+  ],
+  "measured": {
+    "date": "2026-12-25",
+    "eer_percent": 9.9,
+    "unknown_engine_percent": 13.4,
+    "real_voices": 27,
+    "synthetic_voices": 47,
+    "conditions": 12,
+    "reliable": true,
+    "probable_percent": 76,
+    "recent_percent": 91,
+    "accused_percent": 6
+  }
+}

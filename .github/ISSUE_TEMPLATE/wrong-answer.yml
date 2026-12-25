@@ -1,0 +1,59 @@
+name: A wrong answer
+description: An AI voice taken for a person, or a person taken for an AI
+title: "Wrong answer: "
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. A voice that fools the detector is the best way to make it better. You can write in English or in French.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What happened?
+      options:
+        - An AI voice was called real
+        - A person was called synthetic
+        - It stayed on "Not sure"
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Who was speaking?
+      description: The engine or the application, its version and the name of the voice if you know them. Or "a person".
+      placeholder: ElevenLabs v3, voice Rachel
+    validations:
+      required: true
+  - type: dropdown
+    id: heard
+    attributes:
+      label: How was it heard?
+      options:
+        - The sound of the computer
+        - The microphone, from a loudspeaker or a telephone
+        - The microphone, directly
+        - A recording
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Which model answered?
+      description: The page shows its name under the strip.
+      options: [Max, XL, Large, Compact, I do not know]
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Which language was spoken?
+  - type: textarea
+    id: said
+    attributes:
+      label: What did the page say?
+      description: The answers and their times. "Save the readings (CSV)" gives every score, and the file can be attached here.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: If you attach a sound
+      options:
+        - label: The person who speaks agreed, and I have the right to share it.

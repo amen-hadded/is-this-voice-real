@@ -1,0 +1,209 @@
+collection,file,group,rank,real,system,clip
+ArAD,0,17,0,1,real,ArAD_test_01854
+ArAD,0,24,0,1,real,ArAD_test_02637
+ArAD,0,26,0,1,real,ArAD_test_02857
+ArAD,0,28,0,1,real,ArAD_test_03072
+ArAD,0,32,0,1,real,ArAD_test_03509
+ArAD,0,35,0,1,real,ArAD_test_03835
+ArAD,0,6,1,1,real,ArAD_test_00650
+ArAD,0,16,1,1,real,ArAD_test_01747
+ArAD,0,25,1,1,real,ArAD_test_02744
+ArAD,0,27,1,1,real,ArAD_test_02965
+ArAD,0,1,0,0,fake,ArAD_test_00106
+ArAD,0,3,0,0,fake,ArAD_test_00323
+ArAD,0,6,0,0,fake,ArAD_test_00649
+ArAD,0,8,0,0,fake,ArAD_test_00866
+ArAD,0,11,0,0,fake,ArAD_test_01191
+ArAD,0,13,0,0,fake,ArAD_test_01415
+ArAD,0,16,0,0,fake,ArAD_test_01746
+ArAD,0,19,0,0,fake,ArAD_test_02079
+ArAD,0,22,0,0,fake,ArAD_test_02413
+ArAD,0,25,0,0,fake,ArAD_test_02743
+ArAD,0,30,0,0,fake,ArAD_test_03289
+ArAD,0,33,0,0,fake,ArAD_test_03619
+J-SPAW_LA,0,1,0,1,bonafide,F002_R1_E3_M2_BT
+J-SPAW_LA,0,4,0,1,bonafide,F007_R1_E3_M2_BV
+J-SPAW_LA,0,7,0,1,bonafide,F012_R3_E3_M2_BV
+J-SPAW_LA,0,10,0,1,bonafide,F017_R3_E3_M2_BV
+J-SPAW_LA,0,13,0,1,bonafide,M003_R1_E3_M2_BV
+J-SPAW_LA,0,16,0,1,bonafide,M008_R1_E3_M2_BV
+J-SPAW_LA,0,19,0,1,bonafide,M013_R3_E3_M2_BW
+J-SPAW_LA,0,22,0,1,bonafide,M018_R3_E3_M2_BW
+J-SPAW_LA,0,4,1,1,bonafide,F007_R1_E3_M2_BW
+J-SPAW_LA,0,10,1,1,bonafide,F017_R3_E3_M2_BW
+J-SPAW_LA,0,16,1,1,bonafide,M008_R1_E3_M2_BW
+J-SPAW_LA,0,22,1,1,bonafide,M018_R3_E3_M2_BX
+J-SPAW_LA,0,0,0,0,L1,F001_R1_E1_L1_BT
+J-SPAW_LA,0,6,0,0,L1,F011_R3_E1_L1_BV
+J-SPAW_LA,0,9,0,0,L1,F016_R3_E1_L1_BV
+J-SPAW_LA,0,12,0,0,L1,M002_R1_E1_L1_BV
+J-SPAW_LA,0,18,0,0,L1,M012_R1_E1_L1_BW
+J-SPAW_LA,0,21,0,0,L1,M017_R3_E1_L1_BW
+J-SPAW_LA,0,2,0,0,L2,F004_R1_E2_L2_BT
+J-SPAW_LA,0,8,0,0,L2,F014_R3_E2_L2_BV
+J-SPAW_LA,0,11,0,0,L2,F019_R3_E2_L2_BV
+J-SPAW_LA,0,14,0,0,L2,M005_R1_E2_L2_BV
+J-SPAW_LA,0,20,0,0,L2,M015_R3_E2_L2_BW
+J-SPAW_LA,0,23,0,0,L2,M020_R3_E2_L2_BW
+EmoFake_test,0,16,0,1,real,0018_Happy_000907
+EmoFake_test,0,25,0,1,real,0018_Angry_000592
+EmoFake_test,0,30,0,1,real,0018_Neutral_000266
+EmoFake_test,0,36,0,1,real,0014_Surprise_001533
+EmoFake_test,0,51,0,1,real,0014_Surprise_001545
+EmoFake_test,1,10,0,1,real,0018_Happy_000953
+EmoFake_test,1,33,0,1,real,0018_Sad_001297
+EmoFake_test,1,45,0,1,real,0018_Angry_000581
+EmoFake_test,2,10,0,1,real,0018_Neutral_000100
+EmoFake_test,2,33,0,1,real,0018_Happy_000996
+EmoFake_test,2,36,0,1,real,0018_Angry_000497
+EmoFake_test,2,39,0,1,real,0018_Sad_001327
+EmoFake_test,0,42,0,0,S3,S3_Sad2Angry_0018_001074
+EmoFake_test,1,25,0,0,S3,S3_Sad2Neutral_0018_001355
+EmoFake_test,2,30,0,0,S3,S3_Sad2Surprise_0018_001139
+EmoFake_test,0,28,0,0,S4,S4_Sad2Surprise_0014_001358
+EmoFake_test,2,1,0,0,S4,S4_Sad2Angry_0014_001060
+EmoFake_test,2,54,0,0,S4,S4_Sad2Neutral_0018_001223
+EmoFake_test,0,48,0,0,S5,S5_Sad2Surprise_0014_001315
+EmoFake_test,2,7,0,0,S5,S5_Sad2Neutral_0018_001315
+EmoFake_test,1,1,0,0,S6,S6_Sad2Happy_0014_001100
+EmoFake_test,1,48,0,0,S6,S6_Sad2Neutral_0014_001108
+EmoFake_test,0,33,0,0,S7,S7_Sad2Surprise_0014_001244
+EmoFake_test,1,30,0,0,S7,S7_Sad2Neutral_0014_001329
+DECRO,2,45,0,1,ch aidatatang,ch_T0055G0433S0314
+DECRO,3,3,0,1,ch aidatatang,ch_T0055G2121S0086
+DECRO,3,8,0,1,ch aidatatang,ch_T0055G4083S0241
+DECRO,1,30,0,1,ch aishell1,ch_BAC009S0055W0394
+DECRO,1,34,0,1,ch aishell1,ch_BAC009S0178W0358
+DECRO,1,37,0,1,ch aishell1,ch_BAC009S0512W0328
+DECRO,1,39,0,1,ch aishell3,ch_SSB00330308
+DECRO,2,42,0,1,ch aishell3,ch_SSB16250355
+DECRO,0,40,0,1,ch freeST,ch_20170001P00102I0028
+DECRO,1,0,0,1,ch freeST,ch_20170001P00286I0054
+DECRO,1,9,0,1,ch magicdata,ch_37_5195_20170906223309
+DECRO,1,18,0,1,ch magicdata,ch_5_2601_20170702124439
+DECRO,3,17,0,0,ch StarGAN,ch_converted_identity-p239_original-G0036_T0055G0036S0019
+DECRO,3,25,0,0,ch Tacotron,ch_tacotron_496
+DECRO,0,30,0,0,ch baidu,ch_20034233
+DECRO,0,21,0,0,ch fs2mtts,ch_19746
+DECRO,2,32,0,0,ch hifigan,ch_SSB12180084_hifigan
+DECRO,2,14,0,0,ch mbmelgan,ch_SSB09130019_mbmelgan
+DECRO,3,34,0,0,ch nvcnet-cn,ch_test_385_139
+DECRO,2,15,0,0,ch pwg,ch_SSB09130107_pwg
+DECRO,1,13,0,0,ch vits,ch_4788_baker
+DECRO,0,25,0,0,ch xunfei,ch_20009924
+DECRO,7,12,0,0,en FastSpeech2,en_file1559
+DECRO,7,5,0,0,en StarGAN,en_converted_identity-p236_original-230_122
+HABLA,29,2,0,1,Argentina,arf_02484_01588050020
+HABLA,29,7,0,1,Argentina,arf_03853_00378163003
+HABLA,29,13,0,1,Argentina,arf_05679_00718441595
+HABLA,29,18,0,1,Argentina,arf_07060_00152938392
+HABLA,35,1,0,1,Colombia,com_04310_00245664559
+HABLA,35,5,0,1,Colombia,com_06136_01692628906
+HABLA,35,9,0,1,Colombia,com_08421_01186001329
+HABLA,35,13,0,1,Colombia,com_09697_00394008149
+HABLA,35,15,0,1,Peru,pef_00610_01234755602
+HABLA,35,17,0,1,Peru,pef_01208_01836653812
+HABLA,35,18,0,1,Peru,pef_01523_01191795619
+HABLA,35,20,0,1,Peru,pef_02121_01961854795
+HABLA,3,3,0,0,CycleGAN,CycleGAN-clm_06136_01665962578-arf_05679_012288
+HABLA,3,10,0,0,CycleGAN,CycleGAN-cof_04310_01548249039-com_09334_020403
+HABLA,3,17,0,0,CycleGAN,CycleGAN-cof_09697_00281857033-arf_05679_010182
+HABLA,9,3,0,0,Diff,Diff-arm_09334_00497592021-clf_05223_0153674248
+HABLA,9,10,0,0,Diff,Diff-arm_09697_02129575365-pem_02436_0181872239
+HABLA,9,17,0,0,Diff,Diff-clf_03397_01558221291-clf_05223_0029034304
+HABLA,16,7,0,0,StarGAN,StarGAN-arf_03034_01296122498-vem_07049_0199829
+HABLA,22,0,0,0,StarGAN,StarGAN-pem_06136_00515746817-com_07508_0127032
+HABLA,22,14,0,0,StarGAN,StarGAN-vef_09334_01733021077-com_07508_0102663
+HABLA,25,3,0,0,TTS-StarGAN,TTS-StarGAN-arm_05223_00978529683_TTS-vef_06136
+HABLA,25,10,0,0,TTS-StarGAN,TTS-StarGAN-cof_01523_00960018686_TTS-arm_03397
+HABLA,25,17,0,0,TTS-StarGAN,TTS-StarGAN-pef_09334_01992020460_TTS-arf_04311
+PyAra,74,1,0,1,bonafide,real_29118
+PyAra,74,5,0,1,bonafide,real_2948
+PyAra,74,8,0,1,bonafide,real_2975
+PyAra,74,12,0,1,bonafide,real_30108
+PyAra,74,15,0,1,bonafide,real_30379
+PyAra,74,19,0,1,bonafide,real_30739
+PyAra,91,1,0,1,bonafide,real_60004
+PyAra,91,5,0,1,bonafide,real_60365
+PyAra,91,8,0,1,bonafide,real_60635
+PyAra,91,12,0,1,bonafide,real_60996
+PyAra,91,15,0,1,bonafide,real_61265
+PyAra,91,19,0,1,bonafide,real_61625
+PyAra,8,3,0,0,alg_1,alg_1_24809
+PyAra,8,10,0,0,alg_1,alg_1_25439
+PyAra,8,17,0,0,alg_1,alg_1_26069
+PyAra,24,3,0,0,alg_2,alg_2_294
+PyAra,24,10,0,0,alg_2,alg_2_357
+PyAra,24,17,0,0,alg_2,alg_2_420
+PyAra,41,3,0,0,alg_4,alg_4_23780
+PyAra,41,10,0,0,alg_4,alg_4_2441
+PyAra,41,17,0,0,alg_4,alg_4_25041
+PyAra,58,3,0,0,alg_5,alg_5_31789
+PyAra,58,10,0,0,alg_5,alg_5_32418
+PyAra,58,17,0,0,alg_5,alg_5_33048
+XMAD,29,3,0,1,commonvoice-ar real,ar__commonvoice-ar__real__common_voice_ar_24052274
+XMAD,29,9,0,1,commonvoice-ar real,ar__commonvoice-ar__real__common_voice_ar_24055624
+XMAD,29,15,0,1,commonvoice-ar real,ar__commonvoice-ar__real__common_voice_ar_24057246
+XMAD,95,3,0,1,commonvoice-en real,en__commonvoice-en__real__common_voice_en_25163230
+XMAD,95,9,0,1,commonvoice-en real,en__commonvoice-en__real__common_voice_en_25220658
+XMAD,95,15,0,1,commonvoice-en real,en__commonvoice-en__real__common_voice_en_25267897
+XMAD,179,3,0,1,commonvoice-ru real,ru__commonvoice-ru__real__common_voice_ru_27859441
+XMAD,179,9,0,1,commonvoice-ru real,ru__commonvoice-ru__real__common_voice_ru_29103830
+XMAD,179,15,0,1,commonvoice-ru real,ru__commonvoice-ru__real__common_voice_ru_30638918
+XMAD,145,0,0,1,voxpopuli real,ro__voxpopuli__real__20191216-0900-PLENARY-ro_20191216-17:51:10_6
+XMAD,145,2,0,1,voxpopuli real,ro__voxpopuli__real__20200114-0900-PLENARY-ro_20200114-15:19:52_5
+XMAD,145,4,0,1,voxpopuli real,ro__voxpopuli__real__20200213-0900-PLENARY-ro_20200213-10:37:36_5
+XMAD,4,18,0,0,commonvoice-ar fairseq_freevc,ar__commonvoice-ar__fake__common_voice_ar_24037340
+XMAD,12,5,0,0,commonvoice-ar fairseq_knnvc,ar__commonvoice-ar__fake__common_voice_ar_24088596
+XMAD,45,10,0,0,commonvoice-de fairseq+openvoice,de__commonvoice-de__fake__common_voice_de_17375265
+XMAD,45,11,0,0,commonvoice-de xtts_v2,de__commonvoice-de__fake__common_voice_de_17442666
+XMAD,62,10,0,0,commonvoice-en vits+knn,en__commonvoice-en__fake__common_voice_en_20237333
+XMAD,79,7,0,0,commonvoice-en xtts_v2,en__commonvoice-en__fake__common_voice_en_683912
+XMAD,129,10,0,0,commonvoice-ro vits_freevc,ro__commonvoice-ro__fake__common_voice_ro_25798197
+XMAD,129,8,0,0,commonvoice-ro vits_knnvc,ro__commonvoice-ro__fake__common_voice_ro_25793900
+XMAD,162,8,0,0,commonvoice-ru vits+knn,ru__commonvoice-ru__fake__common_voice_ru_33021370
+XMAD,145,17,0,0,commonvoice-ru xtts_v2,ru__commonvoice-ru__fake__common_voice_ru_18904298
+XMAD,195,9,0,0,commonvoice-zh bark+freevc,zh__commonvoice-zh__fake__common_voice_zh-CN_32597553
+XMAD,195,11,0,0,commonvoice-zh tacotron+knnvc,zh__commonvoice-zh__fake__common_voice_zh-CN_32894505
+InTheWild,1,1,0,1,Alec Guinness,ITW_4073
+InTheWild,1,7,0,1,Donald Trump,ITW_4673
+InTheWild,1,9,0,1,Donald Trump,ITW_4873
+InTheWild,1,15,0,1,Bernie Sanders,ITW_5473
+InTheWild,1,18,0,1,Alec Guinness,ITW_5773
+InTheWild,1,21,0,1,Alec Guinness,ITW_6073
+InTheWild,1,24,0,1,Alec Guinness,ITW_6373
+InTheWild,1,27,0,1,Ayn Rand,ITW_6673
+InTheWild,1,29,0,1,JFK,ITW_6873
+InTheWild,1,38,0,1,Christopher Hitchens,ITW_7773
+InTheWild,3,4,0,1,Alec Guinness,ITW_12319
+InTheWild,3,7,0,1,Donald Trump,ITW_12619
+InTheWild,3,12,0,1,Christopher Hitchens,ITW_13119
+InTheWild,3,21,0,1,Donald Trump,ITW_14019
+InTheWild,3,24,0,1,Alec Guinness,ITW_14319
+InTheWild,3,27,0,1,Christopher Hitchens,ITW_14619
+InTheWild,3,29,0,1,Alec Guinness,ITW_14819
+InTheWild,3,35,0,1,Martin Luther King,ITW_15419
+InTheWild,5,1,0,1,Barack Obama,ITW_19963
+InTheWild,5,4,0,1,Bernie Sanders,ITW_20263
+InTheWild,5,7,0,1,Bill Clinton,ITW_20563
+InTheWild,5,9,0,1,Donald Trump,ITW_20763
+InTheWild,5,24,0,1,Richard Nixon,ITW_22263
+InTheWild,5,27,0,1,Alec Guinness,ITW_22563
+InTheWild,5,32,0,1,Donald Trump,ITW_23063
+InTheWild,5,35,0,1,Bill Clinton,ITW_23363
+InTheWild,5,38,0,1,Norm MacDonald,ITW_23663
+InTheWild,1,4,0,0,Mark Zuckerberg,ITW_4373
+InTheWild,1,12,0,0,The Notorious B.I.G.,ITW_5173
+InTheWild,1,32,0,0,Alec Guinness,ITW_7173
+InTheWild,1,35,0,0,Alec Guinness,ITW_7473
+InTheWild,3,1,0,0,Christopher Hitchens,ITW_12019
+InTheWild,3,9,0,0,Bernie Sanders,ITW_12819
+InTheWild,3,15,0,0,Ayn Rand,ITW_13419
+InTheWild,3,18,0,0,Bernie Sanders,ITW_13719
+InTheWild,3,32,0,0,Bill Clinton,ITW_15119
+InTheWild,3,38,0,0,JFK,ITW_15719
+InTheWild,5,12,0,0,Ayn Rand,ITW_21063
+InTheWild,5,15,0,0,Barack Obama,ITW_21363
+InTheWild,5,18,0,0,Ronald Reagan,ITW_21663
+InTheWild,5,21,0,0,Alan Watts,ITW_21963
+InTheWild,5,29,0,0,Bernie Sanders,ITW_22763

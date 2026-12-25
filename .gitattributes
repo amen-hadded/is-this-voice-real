@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.onnx binary
+*.npz binary
+*.flac binary
+*.png binary
+*.jpg binary
+*.webp binary

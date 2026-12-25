@@ -1,0 +1,10 @@
+# To redo the study, on top of the requirements.txt of the application.
+# ffmpeg must be installed too. The study was done with torch 2.2.2 (processor only) and transformers 4.49.
+edge-tts
+matplotlib
+onnx
+pyarrow
+requests
+scipy
+torch
+transformers

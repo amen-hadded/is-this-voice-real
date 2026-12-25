@@ -1,0 +1,16 @@
+{
+  "name": "AASIST",
+  "source": "https://github.com/clovaai/aasist",
+  "commit": "a04c9863f63d44471dde8a6abcb3b082b07cd1d1",
+  "license": "MIT",
+  "samples": 64600,
+  "real_above": 2.0,
+  "synthetic_below": -2.0,
+  "measured": {
+    "date": "2026-12-23",
+    "eer_percent": 58.4,
+    "real_windows": 325,
+    "synthetic_windows": 255,
+    "reliable": false
+  }
+}

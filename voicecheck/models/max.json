@@ -1,0 +1,29 @@
+{
+  "name": "Max",
+  "adds": ["xl"],
+  "source": "https://huggingface.co/varunpadavala/cfic-pellav2-k12-int8",
+  "license": "MIT",
+  "note": "XL, and the first layers of the published detector Pellav2 (Sadanie, 2026) with decisions trained in this project, partly on clips that exclude commercial use; see docs/REPORT.md",
+  "samples": 64600,
+  "real_above": 0.68,
+  "synthetic_below": -2.57,
+  "maybe": [-0.8, -0.8],
+  "early": [
+    [1, 4.52, -6.78, 2.62, -4.9],
+    [2, 2.24, -5.03, 0.73, -2.58],
+    [3, 1.45, -3.33, -0.53, -1.21],
+    [6, 0.68, -2.57, -0.8, -0.8]
+  ],
+  "measured": {
+    "date": "2026-12-25",
+    "eer_percent": 5.0,
+    "unknown_engine_percent": 6.9,
+    "real_voices": 27,
+    "synthetic_voices": 47,
+    "conditions": 12,
+    "reliable": true,
+    "probable_percent": 71,
+    "recent_percent": 94,
+    "accused_percent": 4
+  }
+}

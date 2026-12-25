@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "is-this-voice-real"
+version = "1.0.0"
+description = "Real-time voice deepfake detector that runs on your own computer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT AND CC-BY-NC-4.0"  # the code, then the decisions of XL and Max: see licenses/README.md
+license-files = ["LICENSE", "licenses/*"]
+authors = [{ name = "Amen Allah Hadded" }]
+keywords = ["deepfake detection", "voice deepfake", "synthetic speech", "anti-spoofing", "real time"]
+dynamic = ["dependencies"]
+
+[project.scripts]
+voicecheck = "voicecheck.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/amen-hadded/is-this-voice-real"
+Report = "https://github.com/amen-hadded/is-this-voice-real/blob/main/docs/REPORT.md"
+
+[tool.setuptools]
+packages = ["voicecheck"]
+
+[tool.setuptools.package-data]
+voicecheck = ["models/*", "web/*"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }

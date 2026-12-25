@@ -1,0 +1,489 @@
+part,collection,real,system,voice,path,start,size
+learn,ReplayDF,1,played,JBL Flip 4,wav/0129dbe27753/benign/en/01357c7d1783.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",JBL Flip 4,wav/0129dbe27753/spoof/xtts_v2/en/0b317c067525.wav,0,220544
+learn,ReplayDF,1,played,S2-010,wav/0220278671f0/benign/fr/00afb353ff60.wav,0,220544
+learn,ReplayDF,0,"bark, played",S2-010,wav/0220278671f0/spoof/bark/fr/27a8b6e6b3b9.wav,0,220544
+learn,ReplayDF,1,played,Bose Mini II SE Soundlink,wav/09252b6aeda2/benign/de/02f79cc84bcf.wav,0,220544
+learn,ReplayDF,0,"vits, played",Bose Mini II SE Soundlink,wav/09252b6aeda2/spoof/vits/de/0b0681f231f2.wav,0,220544
+exam,ReplayDF,1,played,Dell Zylux Multimediasystem,wav/0a3e1102d87a/benign/es/02736a0496a5.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",Dell Zylux Multimediasystem,wav/0a3e1102d87a/spoof/xtts_v1.1/es/0f050c46e2bc.wav,0,220544
+learn,ReplayDF,1,played,Logitech Z323,wav/0a81454a7e50/benign/it/05acf302a003.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Logitech Z323,wav/0a81454a7e50/spoof/xtts_v2/pl/1fd7086efabb.wav,0,220544
+learn,ReplayDF,1,played,Bose Mini II SE Soundlink,wav/0af776b43107/benign/pl/013fe4f7dacb.wav,0,220544
+learn,ReplayDF,0,"bark, played",Bose Mini II SE Soundlink,wav/0af776b43107/spoof/bark/en/22a6435bffa5.wav,0,220544
+learn,ReplayDF,1,played,Built-in speaker MacBook Air 2011,wav/0afe9a9f46a3/benign/en/067b1e32eace.wav,0,220544
+learn,ReplayDF,0,"vits, played",Built-in speaker MacBook Air 2011,wav/0afe9a9f46a3/spoof/vits/fr/36816cea8761.wav,0,220544
+learn,ReplayDF,1,played,Soundbar SAMSUNG HW-B750D,wav/12d6264792f7/benign/fr/03a07b7416ec.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",Soundbar SAMSUNG HW-B750D,wav/12d6264792f7/spoof/xtts_v1.1/de/0a01166e1e19.wav,0,220544
+exam,ReplayDF,1,played,ThinkPad P15 Gen 1 built-in speaker,wav/19041364056f/benign/de/001f61583c45.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",ThinkPad P15 Gen 1 built-in speaker,wav/19041364056f/spoof/xtts_v2/it/1a716c0a4435.wav,0,220544
+exam,ReplayDF,1,played,Sigma SP300,wav/198e8d00503c/benign/es/00ed4e074c8e.wav,0,220544
+exam,ReplayDF,0,"bark, played",Sigma SP300,wav/198e8d00503c/spoof/bark/pl/0087ec43b93a.wav,0,220544
+learn,ReplayDF,1,played,iiyama ProLite XUB2792QSN,wav/1e1ddcbf2d67/benign/it/063c03f1e398.wav,0,220544
+learn,ReplayDF,0,"vits, played",iiyama ProLite XUB2792QSN,wav/1e1ddcbf2d67/spoof/vits/en/1d4d8bb0b706.wav,0,220544
+exam,ReplayDF,1,played,Dell Zylux Multimediasystem,wav/23cc4155e157/benign/pl/084f7c1c8b4b.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",Dell Zylux Multimediasystem,wav/23cc4155e157/spoof/xtts_v1.1/fr/008686821e78.wav,0,220544
+learn,ReplayDF,1,played,S2-010,wav/272cecb1d884/benign/en/044a11dad51a.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",S2-010,wav/272cecb1d884/spoof/xtts_v2/es/3a80835aa917.wav,0,220544
+learn,ReplayDF,1,played,Logitech Z323,wav/27a8d37b996b/benign/fr/045e43ef487f.wav,0,220544
+learn,ReplayDF,0,"bark, played",Logitech Z323,wav/27a8d37b996b/spoof/bark/it/0d02dced7a40.wav,0,220544
+learn,ReplayDF,1,played,Built-in speaker MacBook Air 2011,wav/2a16eaf2ea3d/benign/de/0b0681f231f2.wav,0,220544
+learn,ReplayDF,0,"vits, played",Built-in speaker MacBook Air 2011,wav/2a16eaf2ea3d/spoof/vits/pl/0bcb7b6c2792.wav,0,220544
+exam,ReplayDF,1,played,Sigma SP300,wav/2d2491ed5756/benign/es/0245de328ac5.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",Sigma SP300,wav/2d2491ed5756/spoof/xtts_v1.1/en/02fbc5014875.wav,0,220544
+exam,ReplayDF,1,played,Philips AT10/00 Speaker,wav/2ed122bf4107/benign/it/003cc8200c06.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",Philips AT10/00 Speaker,wav/2ed122bf4107/spoof/xtts_v2/de/0a31dcf3a079.wav,0,220544
+exam,ReplayDF,1,played,Dell Monitor U4025QW built in speakers,wav/30309830f00c/benign/pl/0349631a076e.wav,0,220544
+exam,ReplayDF,0,"bark, played",Dell Monitor U4025QW built in speakers,wav/30309830f00c/spoof/bark/es/0e8632b8c112.wav,0,220544
+learn,ReplayDF,1,played,iiyama ProLite XUB2792QSN,wav/326c69561d73/benign/en/02df7432a4f8.wav,0,220544
+learn,ReplayDF,0,"vits, played",iiyama ProLite XUB2792QSN,wav/326c69561d73/spoof/vits/it/0b0bebe900e3.wav,0,220544
+exam,ReplayDF,1,played,MacBook Pro 13 2020 Speakers,wav/3335a9bf0fce/benign/fr/03088386fb8f.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",MacBook Pro 13 2020 Speakers,wav/3335a9bf0fce/spoof/xtts_v1.1/pl/0114c581cc16.wav,0,220544
+learn,ReplayDF,1,played,Logitech Z323,wav/373d5e1728a8/benign/de/10f133612bc2.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Logitech Z323,wav/373d5e1728a8/spoof/xtts_v2/fr/0b3de8d12349.wav,0,220544
+learn,ReplayDF,1,played,Meeting Owl Pro,wav/37c5b9c5a188/benign/es/007ec5df8b3f.wav,0,220544
+learn,ReplayDF,0,"bark, played",Meeting Owl Pro,wav/37c5b9c5a188/spoof/bark/de/19475853d4a1.wav,0,220544
+exam,ReplayDF,1,played,Dell Zylux Multimediasystem,wav/3859684610be/benign/it/020f71b22121.wav,0,220544
+exam,ReplayDF,0,"vits, played",Dell Zylux Multimediasystem,wav/3859684610be/spoof/vits/es/45c2179734a5.wav,0,220544
+exam,ReplayDF,1,played,Philips AT10/00 Speaker,wav/38601774f90f/benign/pl/06062b58d144.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",Philips AT10/00 Speaker,wav/38601774f90f/spoof/xtts_v1.1/it/20f5cb495473.wav,0,220544
+learn,ReplayDF,1,played,Bose Mini II SE Soundlink,wav/3a78c3dcdc19/benign/en/042f00dbe282.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Bose Mini II SE Soundlink,wav/3a78c3dcdc19/spoof/xtts_v2/en/126157ddf730.wav,0,220544
+learn,ReplayDF,1,played,Meeting Owl Pro,wav/3b5ab255ffd9/benign/fr/08998576da8c.wav,0,220544
+learn,ReplayDF,0,"bark, played",Meeting Owl Pro,wav/3b5ab255ffd9/spoof/bark/fr/1424fb9e1488.wav,0,220544
+exam,ReplayDF,1,played,Sigma SP300,wav/41e4a426e23d/benign/de/0b9e77b8aa40.wav,0,220544
+exam,ReplayDF,0,"vits, played",Sigma SP300,wav/41e4a426e23d/spoof/vits/de/0c47fb083425.wav,0,220544
+learn,ReplayDF,1,played,MacBook Pro 13 2017 Built-in Speakers,wav/41fe2dd222e1/benign/es/0333aeb57ca7.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",MacBook Pro 13 2017 Built-in Speakers,wav/41fe2dd222e1/spoof/xtts_v1.1/es/14d7dcbf60d8.wav,0,220544
+exam,ReplayDF,1,played,Sigma SP300,wav/43a882882ff1/benign/it/05ceb2c4dc37.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",Sigma SP300,wav/43a882882ff1/spoof/xtts_v2/pl/778b65bc68f1.wav,0,220544
+learn,ReplayDF,1,played,Soundbar SAMSUNG HW-B750D,wav/48a43214871e/benign/pl/03c471e7aa85.wav,0,220544
+learn,ReplayDF,0,"bark, played",Soundbar SAMSUNG HW-B750D,wav/48a43214871e/spoof/bark/en/1dff1a91ccf6.wav,0,220544
+exam,ReplayDF,1,played,MacBook Pro 13 2020 Speakers,wav/4ac5210c9a3c/benign/en/09918db67c36.wav,0,220544
+exam,ReplayDF,0,"vits, played",MacBook Pro 13 2020 Speakers,wav/4ac5210c9a3c/spoof/vits/fr/1ecc7aa71d58.wav,0,220544
+exam,ReplayDF,1,played,Dell Zylux Multimediasystem,wav/4ed01fdbd6fd/benign/fr/0162c68f60da.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",Dell Zylux Multimediasystem,wav/4ed01fdbd6fd/spoof/xtts_v1.1/de/07dc6ab828a6.wav,0,220544
+exam,ReplayDF,1,played,Dell Monitor U4025QW built in speakers,wav/50f760a5493d/benign/de/001aef7d8a40.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",Dell Monitor U4025QW built in speakers,wav/50f760a5493d/spoof/xtts_v2/it/0b2090c8095b.wav,0,220544
+exam,ReplayDF,1,played,Philips AT10/00 Speaker,wav/51cdbb7946a7/benign/es/108b18e47e1d.wav,0,220544
+exam,ReplayDF,0,"bark, played",Philips AT10/00 Speaker,wav/51cdbb7946a7/spoof/bark/pl/0f5744a2753a.wav,0,220544
+learn,ReplayDF,1,played,JBL Flip 4,wav/5716a9adc44d/benign/it/05e2a3f04dc9.wav,0,220544
+learn,ReplayDF,0,"vits, played",JBL Flip 4,wav/5716a9adc44d/spoof/vits/en/05e5b90d25f6.wav,0,220544
+learn,ReplayDF,1,played,S2-010,wav/5c0f99ff5049/benign/pl/1035be464064.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",S2-010,wav/5c0f99ff5049/spoof/xtts_v1.1/fr/096221464bec.wav,0,220544
+learn,ReplayDF,1,played,Jabra PHS002W,wav/5d24e452524e/benign/en/02b44b14f246.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Jabra PHS002W,wav/5d24e452524e/spoof/xtts_v2/es/162c99ab1da7.wav,0,220544
+exam,ReplayDF,1,played,Sigma SP300,wav/6017531a282e/benign/fr/0b673a855df2.wav,0,220544
+exam,ReplayDF,0,"bark, played",Sigma SP300,wav/6017531a282e/spoof/bark/it/733cbb955da8.wav,0,220544
+exam,ReplayDF,1,played,Dell Zylux Multimediasystem,wav/6a7712aa6d4a/benign/de/0639928fa631.wav,0,220544
+exam,ReplayDF,0,"vits, played",Dell Zylux Multimediasystem,wav/6a7712aa6d4a/spoof/vits/pl/26bc0e5f6409.wav,0,220544
+exam,ReplayDF,1,played,LAYEN i-SYNC,wav/705cd4d00798/benign/es/0292b0ab5549.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",LAYEN i-SYNC,wav/705cd4d00798/spoof/xtts_v1.1/en/0f94a77e96da.wav,0,220544
+exam,ReplayDF,1,played,Philips AT10/00 Speaker,wav/71f98a7edddf/benign/it/0eeb7932a22f.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",Philips AT10/00 Speaker,wav/71f98a7edddf/spoof/xtts_v2/de/3281b7e618e3.wav,0,220544
+learn,ReplayDF,1,played,Bose Mini II SE Soundlink,wav/74606a6b5502/benign/pl/037f09facafb.wav,0,220544
+learn,ReplayDF,0,"bark, played",Bose Mini II SE Soundlink,wav/74606a6b5502/spoof/bark/es/0388c988a350.wav,0,220544
+learn,ReplayDF,1,played,Creative Pebble USB,wav/751d54ad0637/benign/en/14f67299c980.wav,0,220544
+learn,ReplayDF,0,"vits, played",Creative Pebble USB,wav/751d54ad0637/spoof/vits/it/230621f4b9eb.wav,0,220544
+learn,ReplayDF,1,played,Bose Mini II SE Soundlink,wav/77163bfc865c/benign/fr/01e39da501e1.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",Bose Mini II SE Soundlink,wav/77163bfc865c/spoof/xtts_v1.1/pl/2322de6f35b0.wav,0,220544
+learn,ReplayDF,1,played,Logitech Z323,wav/7a138d4031ea/benign/de/00864334b990.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Logitech Z323,wav/7a138d4031ea/spoof/xtts_v2/fr/11134db9ba69.wav,0,220544
+learn,ReplayDF,1,played,Meeting Owl Pro,wav/7c4a9a50a6bb/benign/es/0e8632b8c112.wav,0,220544
+learn,ReplayDF,0,"bark, played",Meeting Owl Pro,wav/7c4a9a50a6bb/spoof/bark/de/12e5a41a0129.wav,0,220544
+exam,ReplayDF,1,played,Dell Monitor U4025QW built in speakers,wav/7e58acd762bd/benign/it/167e5b378b26.wav,0,220544
+exam,ReplayDF,0,"vits, played",Dell Monitor U4025QW built in speakers,wav/7e58acd762bd/spoof/vits/es/1f0010e9ef27.wav,0,220544
+learn,ReplayDF,1,played,Oliver Wyman speaker (20cm),wav/83e4ddad49d2/benign/pl/07e37a7e1715.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",Oliver Wyman speaker (20cm),wav/83e4ddad49d2/spoof/xtts_v1.1/it/1fa97b731ecf.wav,0,220544
+exam,ReplayDF,1,played,Sigma SP300,wav/844aec996c44/benign/en/00295365a89e.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",Sigma SP300,wav/844aec996c44/spoof/xtts_v2/en/3b5aaf813681.wav,0,220544
+learn,ReplayDF,1,played,SteelSeries Arctis 3 2019 Headset,wav/848b3883f811/benign/fr/00d0211bee4c.wav,0,220544
+learn,ReplayDF,0,"bark, played",SteelSeries Arctis 3 2019 Headset,wav/848b3883f811/spoof/bark/fr/0d5159296f07.wav,0,220544
+learn,ReplayDF,1,played,Creative Pebble USB,wav/87f6f9a9ca86/benign/de/01ece9af42aa.wav,0,220544
+learn,ReplayDF,0,"vits, played",Creative Pebble USB,wav/87f6f9a9ca86/spoof/vits/de/1056329379c3.wav,0,220544
+exam,ReplayDF,1,played,MacBook Pro 13 2020 Speakers,wav/89e1d39114e4/benign/es/024d49e12d30.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",MacBook Pro 13 2020 Speakers,wav/89e1d39114e4/spoof/xtts_v1.1/es/0cca5a051380.wav,0,220544
+learn,ReplayDF,1,played,Built-in speaker MacBook Air 2011,wav/8a35c5b6a913/benign/it/00e56c825c7e.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Built-in speaker MacBook Air 2011,wav/8a35c5b6a913/spoof/xtts_v2/pl/1ce07f296043.wav,0,220544
+learn,ReplayDF,1,played,SteelSeries Arctis 3 2019 Headset,wav/8ae17faac9a0/benign/pl/007361d33ce3.wav,0,220544
+learn,ReplayDF,0,"bark, played",SteelSeries Arctis 3 2019 Headset,wav/8ae17faac9a0/spoof/bark/en/0b5a21841580.wav,0,220544
+exam,ReplayDF,1,played,MacBook Pro 13 2020 Speakers,wav/8dfeb1ddef8b/benign/en/0572267b6415.wav,0,220544
+exam,ReplayDF,0,"vits, played",MacBook Pro 13 2020 Speakers,wav/8dfeb1ddef8b/spoof/vits/fr/0f513667cfd9.wav,0,220544
+exam,ReplayDF,1,played,Mackie MR5,wav/8f4967522fa6/benign/fr/00c0c3abad52.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",Mackie MR5,wav/8f4967522fa6/spoof/xtts_v1.1/de/0a678a2752b9.wav,0,220544
+learn,ReplayDF,1,played,S2-010,wav/93757a80cda6/benign/de/02f79cc84bcf.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",S2-010,wav/93757a80cda6/spoof/xtts_v2/it/1a3f4fbcdb9a.wav,0,220544
+learn,ReplayDF,1,played,iiyama ProLite XUB2792QSN,wav/965c6c8e062e/benign/es/07225c909b7c.wav,0,220544
+learn,ReplayDF,0,"bark, played",iiyama ProLite XUB2792QSN,wav/965c6c8e062e/spoof/bark/pl/06508898bedc.wav,0,220544
+learn,ReplayDF,1,played,Bose Mini II SE Soundlink,wav/9ad81aac9ca6/benign/it/015b74052bda.wav,0,220544
+learn,ReplayDF,0,"vits, played",Bose Mini II SE Soundlink,wav/9ad81aac9ca6/spoof/vits/en/1f2a816da59a.wav,0,220544
+learn,ReplayDF,1,played,Jabra PHS002W,wav/9d3f9364c5f4/benign/pl/043184b88501.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",Jabra PHS002W,wav/9d3f9364c5f4/spoof/xtts_v1.1/fr/01b23fe495dd.wav,0,220544
+learn,ReplayDF,1,played,Jabra PHS002W,wav/9f914369824e/benign/en/00f461eb3fa3.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Jabra PHS002W,wav/9f914369824e/spoof/xtts_v2/es/1a28c8f543b3.wav,0,220544
+learn,ReplayDF,1,played,JBL Flip 4,wav/a13703abaffd/benign/fr/0dab0564e628.wav,0,220544
+learn,ReplayDF,0,"bark, played",JBL Flip 4,wav/a13703abaffd/spoof/bark/it/105babcebe42.wav,0,220544
+exam,ReplayDF,1,played,Philips AT10/00 Speaker,wav/a3856cbdb363/benign/de/02c5284e0e97.wav,0,220544
+exam,ReplayDF,0,"vits, played",Philips AT10/00 Speaker,wav/a3856cbdb363/spoof/vits/pl/2538ec3291b7.wav,0,220544
+exam,ReplayDF,1,played,MacBook Pro 13 2020 Speakers,wav/a38f5150185b/benign/es/0232ecaa8238.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",MacBook Pro 13 2020 Speakers,wav/a38f5150185b/spoof/xtts_v1.1/en/10c31bbd8cdf.wav,0,220544
+exam,ReplayDF,1,played,Sigma SP300,wav/a39dd3113fee/benign/it/02494a996072.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",Sigma SP300,wav/a39dd3113fee/spoof/xtts_v2/de/0688a09a1ed9.wav,0,220544
+learn,ReplayDF,1,played,Soundbar SAMSUNG HW-B750D,wav/a75bbea7c0ba/benign/pl/0349631a076e.wav,0,220544
+learn,ReplayDF,0,"bark, played",Soundbar SAMSUNG HW-B750D,wav/a75bbea7c0ba/spoof/bark/es/1b127622cfff.wav,0,220544
+learn,ReplayDF,1,played,SteelSeries Arctis 3 2019 Headset,wav/a7e254bd9748/benign/en/0953c5360ff5.wav,0,220544
+learn,ReplayDF,0,"vits, played",SteelSeries Arctis 3 2019 Headset,wav/a7e254bd9748/spoof/vits/it/1ea121a84c77.wav,0,220544
+exam,ReplayDF,1,played,ThinkPad P15 Gen 1 built-in speaker,wav/a920fd7a5acd/benign/fr/00e027bcbc05.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",ThinkPad P15 Gen 1 built-in speaker,wav/a920fd7a5acd/spoof/xtts_v1.1/pl/0c6fcd02f504.wav,0,220544
+exam,ReplayDF,1,played,Dell Zylux Multimediasystem,wav/af0354735d52/benign/de/0ef2ec4d2b6c.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",Dell Zylux Multimediasystem,wav/af0354735d52/spoof/xtts_v2/fr/2812bacf8738.wav,0,220544
+learn,ReplayDF,1,played,Soundbar SAMSUNG HW-B750D,wav/b0601b79fdad/benign/es/0407e294adb6.wav,0,220544
+learn,ReplayDF,0,"bark, played",Soundbar SAMSUNG HW-B750D,wav/b0601b79fdad/spoof/bark/de/324311162ed3.wav,0,220544
+exam,ReplayDF,1,played,Oliver Wyman speaker (60cm),wav/b40639676869/benign/it/037c2def4740.wav,0,220544
+exam,ReplayDF,0,"vits, played",Oliver Wyman speaker (60cm),wav/b40639676869/spoof/vits/es/04b0ed07c22a.wav,0,220544
+learn,ReplayDF,1,played,SteelSeries Arctis 3 2019 Headset,wav/b52cbe56689a/benign/pl/0175c9e46df4.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",SteelSeries Arctis 3 2019 Headset,wav/b52cbe56689a/spoof/xtts_v1.1/it/00e98c66b3f0.wav,0,220544
+learn,ReplayDF,1,played,Bose Mini II SE Soundlink,wav/b5a0a107e0e5/benign/en/010bb964dcad.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Bose Mini II SE Soundlink,wav/b5a0a107e0e5/spoof/xtts_v2/en/032f73130cc6.wav,0,220544
+learn,ReplayDF,1,played,JBL Flip 4,wav/b8a7303eb40f/benign/fr/014c82bc0b70.wav,0,220544
+learn,ReplayDF,0,"bark, played",JBL Flip 4,wav/b8a7303eb40f/spoof/bark/fr/115e2d123af1.wav,0,220544
+learn,ReplayDF,1,played,JBL Flip 4,wav/b8dc9ff08aeb/benign/de/16fe0484f160.wav,0,220544
+learn,ReplayDF,0,"vits, played",JBL Flip 4,wav/b8dc9ff08aeb/spoof/vits/de/1d5d6bc17044.wav,0,220544
+learn,ReplayDF,1,played,MacBook Pro 13 2017 Built-in Speakers,wav/bd1d784a2975/benign/es/0c7213af1e29.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",MacBook Pro 13 2017 Built-in Speakers,wav/bd1d784a2975/spoof/xtts_v1.1/es/27f5c0a9cf5b.wav,0,220544
+exam,ReplayDF,1,played,Bose QuietComfort,wav/c18ae1721be1/benign/it/03a3a1c78832.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",Bose QuietComfort,wav/c18ae1721be1/spoof/xtts_v2/pl/19589bf833dd.wav,0,220544
+exam,ReplayDF,1,played,Philips AT10/00 Speaker,wav/c39b2a0fbef0/benign/pl/1209c46bf096.wav,0,220544
+exam,ReplayDF,0,"bark, played",Philips AT10/00 Speaker,wav/c39b2a0fbef0/spoof/bark/en/1151e6e12040.wav,0,220544
+learn,ReplayDF,1,played,Bose Mini II SE Soundlink,wav/c537ea39e5f3/benign/en/1986addf1b33.wav,0,220544
+learn,ReplayDF,0,"vits, played",Bose Mini II SE Soundlink,wav/c537ea39e5f3/spoof/vits/fr/1ff13693df1e.wav,0,220544
+learn,ReplayDF,1,played,S2-010,wav/c5b702c6639c/benign/fr/014164ea3197.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",S2-010,wav/c5b702c6639c/spoof/xtts_v1.1/de/02388c5ee462.wav,0,220544
+learn,ReplayDF,1,played,Creative Pebble USB,wav/c657b0e5c007/benign/de/1394af5aaa63.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Creative Pebble USB,wav/c657b0e5c007/spoof/xtts_v2/it/190f03dca2fd.wav,0,220544
+exam,ReplayDF,1,played,Dell Zylux Multimediasystem,wav/ca28c3247e09/benign/es/0232ecaa8238.wav,0,220544
+exam,ReplayDF,0,"bark, played",Dell Zylux Multimediasystem,wav/ca28c3247e09/spoof/bark/pl/2b1a8246bfaf.wav,0,220544
+exam,ReplayDF,1,played,Sigma SP300,wav/ca84735ecb1a/benign/it/00783ff1c2d1.wav,0,220544
+exam,ReplayDF,0,"vits, played",Sigma SP300,wav/ca84735ecb1a/spoof/vits/en/13ad869856d9.wav,0,220544
+learn,ReplayDF,1,played,Logitech Z323,wav/cb950c10d623/benign/pl/04eda3003f16.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",Logitech Z323,wav/cb950c10d623/spoof/xtts_v1.1/fr/19d1aaa37cab.wav,0,220544
+learn,ReplayDF,1,played,Meeting Owl Pro,wav/ce9b491632bc/benign/en/010bb964dcad.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Meeting Owl Pro,wav/ce9b491632bc/spoof/xtts_v2/es/154d686da6e9.wav,0,220544
+learn,ReplayDF,1,played,Sound Intone MS200 Headphones,wav/d154dc243923/benign/fr/0b673a855df2.wav,0,220544
+learn,ReplayDF,0,"bark, played",Sound Intone MS200 Headphones,wav/d154dc243923/spoof/bark/it/207c90e3dc68.wav,0,220544
+learn,ReplayDF,1,played,JBL Flip 4,wav/d8a68b2cda2b/benign/de/0b5577952d7a.wav,0,220544
+learn,ReplayDF,0,"vits, played",JBL Flip 4,wav/d8a68b2cda2b/spoof/vits/pl/0143838ce77f.wav,0,220544
+learn,ReplayDF,1,played,S2-010,wav/daa3aa381787/benign/es/095a3f4f296b.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",S2-010,wav/daa3aa381787/spoof/xtts_v1.1/en/22fffe307c7d.wav,0,220544
+exam,ReplayDF,1,played,Mackie MR5,wav/dc573e363937/benign/it/00e56c825c7e.wav,0,220544
+exam,ReplayDF,0,"xtts_v2, played",Mackie MR5,wav/dc573e363937/spoof/xtts_v2/de/4a11ab62b8db.wav,0,220544
+learn,ReplayDF,1,played,T14s,wav/dd09de2a982e/benign/pl/00115cdb6e8a.wav,0,220544
+learn,ReplayDF,0,"bark, played",T14s,wav/dd09de2a982e/spoof/bark/es/1622baa1589e.wav,0,220544
+learn,ReplayDF,1,played,Jabra Evolve2 40 Headset,wav/dd642a8c091a/benign/en/05e5b90d25f6.wav,0,220544
+learn,ReplayDF,0,"vits, played",Jabra Evolve2 40 Headset,wav/dd642a8c091a/spoof/vits/it/093cc83b4b11.wav,0,220544
+learn,ReplayDF,1,played,JBL Flip 4,wav/dfebbf7d7f86/benign/fr/07ee9f15f928.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",JBL Flip 4,wav/dfebbf7d7f86/spoof/xtts_v1.1/pl/090c5a59a8b6.wav,0,220544
+learn,ReplayDF,1,played,iiyama ProLite XUB2792QSN,wav/e423db9b72e8/benign/de/03f841f4c47b.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",iiyama ProLite XUB2792QSN,wav/e423db9b72e8/spoof/xtts_v2/fr/2934ebaea626.wav,0,220544
+learn,ReplayDF,1,played,iiyama ProLite XUB2792QSN,wav/e6c84a12959b/benign/es/021bc83b8131.wav,0,220544
+learn,ReplayDF,0,"bark, played",iiyama ProLite XUB2792QSN,wav/e6c84a12959b/spoof/bark/de/18e532d9ef93.wav,0,220544
+learn,ReplayDF,1,played,Soundbar SAMSUNG HW-B750D,wav/e7a8d116be51/benign/it/1149bd956b40.wav,0,220544
+learn,ReplayDF,0,"vits, played",Soundbar SAMSUNG HW-B750D,wav/e7a8d116be51/spoof/vits/es/21c2b5520d93.wav,0,220544
+learn,ReplayDF,1,played,ThinkPad P14s Gen2,wav/e9f8427e4653/benign/pl/054a27697e2c.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",ThinkPad P14s Gen2,wav/e9f8427e4653/spoof/xtts_v1.1/it/1f3fc8f22826.wav,0,220544
+learn,ReplayDF,1,played,Logitech Z323,wav/ea61ba26e476/benign/en/0232e58f463c.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Logitech Z323,wav/ea61ba26e476/spoof/xtts_v2/en/15be7f777622.wav,0,220544
+learn,ReplayDF,1,played,JBL Flip 4,wav/ea884fdb7209/benign/fr/008686821e78.wav,0,220544
+learn,ReplayDF,0,"bark, played",JBL Flip 4,wav/ea884fdb7209/spoof/bark/fr/45f64c3a2456.wav,0,220544
+learn,ReplayDF,1,played,Creative Pebble USB,wav/eb00e6796b7a/benign/de/05fcbe08bb1b.wav,0,220544
+learn,ReplayDF,0,"vits, played",Creative Pebble USB,wav/eb00e6796b7a/spoof/vits/de/1227211dbf98.wav,0,220544
+learn,ReplayDF,1,played,Creative Pebble USB,wav/eb22ed7f96af/benign/es/047fda885694.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",Creative Pebble USB,wav/eb22ed7f96af/spoof/xtts_v1.1/es/358ccbe61c82.wav,0,220544
+learn,ReplayDF,1,played,Logitech Z323,wav/f01cb40c918e/benign/it/0333725a8cf6.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Logitech Z323,wav/f01cb40c918e/spoof/xtts_v2/pl/1037f4330851.wav,0,220544
+learn,ReplayDF,1,played,Oliver Wyman speaker (10cm),wav/f05c24dc2b81/benign/pl/0499e8d24ad7.wav,0,220544
+learn,ReplayDF,0,"bark, played",Oliver Wyman speaker (10cm),wav/f05c24dc2b81/spoof/bark/en/06994c21bbfa.wav,0,220544
+learn,ReplayDF,1,played,SteelSeries Arctis 3 2019 Headset,wav/f1f2e822fd81/benign/en/04645fbbe94f.wav,0,220544
+learn,ReplayDF,0,"vits, played",SteelSeries Arctis 3 2019 Headset,wav/f1f2e822fd81/spoof/vits/fr/066cb040027a.wav,0,220544
+learn,ReplayDF,1,played,OneOdio A70 Headphones,wav/f2e836658a50/benign/fr/0127e4591526.wav,0,220544
+learn,ReplayDF,0,"xtts_v1.1, played",OneOdio A70 Headphones,wav/f2e836658a50/spoof/xtts_v1.1/de/19b7827668c9.wav,0,220544
+learn,ReplayDF,1,played,Creative Pebble USB,wav/f8300cda7bd4/benign/de/201291f108bf.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Creative Pebble USB,wav/f8300cda7bd4/spoof/xtts_v2/it/1c38bd2a2532.wav,0,220544
+learn,ReplayDF,1,played,MacBook Pro 13 2017 Built-in Speakers,wav/f8d8b766284b/benign/es/00a1228a4191.wav,0,220544
+learn,ReplayDF,0,"bark, played",MacBook Pro 13 2017 Built-in Speakers,wav/f8d8b766284b/spoof/bark/pl/03d96a3d636a.wav,0,220544
+learn,ReplayDF,1,played,Creative Pebble USB,wav/fab4d8808d57/benign/it/05ceb2c4dc37.wav,0,220544
+learn,ReplayDF,0,"vits, played",Creative Pebble USB,wav/fab4d8808d57/spoof/vits/en/3c7e0f815475.wav,0,220544
+exam,ReplayDF,1,played,Dell Zylux Multimediasystem,wav/fbf472c53584/benign/pl/04af80a394da.wav,0,220544
+exam,ReplayDF,0,"xtts_v1.1, played",Dell Zylux Multimediasystem,wav/fbf472c53584/spoof/xtts_v1.1/fr/0ca1deeee073.wav,0,220544
+learn,ReplayDF,1,played,Logitech Z323,wav/fc657248a15f/benign/en/003a94ebd53f.wav,0,220544
+learn,ReplayDF,0,"xtts_v2, played",Logitech Z323,wav/fc657248a15f/spoof/xtts_v2/es/388ed29ddec9.wav,0,220544
+learn,ReplayDF,1,played,Meeting Owl Pro,wav/fd890ebf4fb8/benign/fr/0b673a855df2.wav,0,220544
+learn,ReplayDF,0,"bark, played",Meeting Owl Pro,wav/fd890ebf4fb8/spoof/bark/it/05351bc2f8a6.wav,0,220544
+learn,GPT-4o,0,GPT-4o,alloy,english_alloy_intense_embarrassment_shyness_mortification_and_self-consciousness.tar,0,240556
+learn,GPT-4o,0,GPT-4o,alloy,voice_acting_outputs-alloy-acting-challange-prompts_000.tar,0,240556
+learn,GPT-4o,0,GPT-4o,ash,english_ash_intense_embarrassment_shyness_mortification_and_self-consciousness.tar,0,240556
+learn,GPT-4o,0,GPT-4o,ash,voice_acting_outputs-ash-emotion-prompts_001.tar,0,240556
+learn,GPT-4o,0,GPT-4o,ballad,english_ballad_intense_disgust_revulsion_abhorrence_and_loathing.tar,0,240556
+learn,GPT-4o,0,GPT-4o,ballad,english_ballad_intense_relief_solace_comfort_and_liberation.tar,0,240556
+exam,GPT-4o,0,GPT-4o,coral,english_coral_intense_disgust_revulsion_abhorrence_and_loathing.tar,0,240556
+exam,GPT-4o,0,GPT-4o,coral,english_coral_intense_relief_solace_comfort_and_liberation.tar,0,240556
+exam,GPT-4o,0,GPT-4o,echo,english_echo_intense_doubt_distrust_suspicion_skepticism_and_uncertainty.tar,0,240556
+exam,GPT-4o,0,GPT-4o,echo,english_echo_intense_teasing_bantering_and_playful_mocking.tar,0,240556
+learn,GPT-4o,0,GPT-4o,fable,english_fable_intense_disgust_revulsion_abhorrence_and_loathing.tar,0,240556
+learn,GPT-4o,0,GPT-4o,fable,english_fable_intense_relief_solace_comfort_and_liberation.tar,0,240556
+learn,GPT-4o,0,GPT-4o,nova,english_nova_intense_disgust_revulsion_abhorrence_and_loathing.tar,0,240556
+learn,GPT-4o,0,GPT-4o,nova,english_nova_intense_relief_solace_comfort_and_liberation.tar,0,240556
+learn,GPT-4o,0,GPT-4o,onyx,english_onyx_intense_disgust_revulsion_abhorrence_and_loathing.tar,0,240556
+learn,GPT-4o,0,GPT-4o,onyx,english_onyx_intense_relief_solace_comfort_and_liberation.tar,0,240556
+exam,GPT-4o,0,GPT-4o,sage,english_sage_intense_embarrassment_shyness_mortification_and_self-consciousness.tar,0,240556
+exam,GPT-4o,0,GPT-4o,sage,voice_acting_outputs-sage-acting-challange-prompts_002.tar,0,240556
+exam,GPT-4o,0,GPT-4o,shimmer,english_shimmer_intense_contentment_relaxation_peacefulness_calmness_satisfaction_and_serenity.tar,0,240556
+exam,GPT-4o,0,GPT-4o,shimmer,english_shimmer_intense_physical_pain_suffering_torment_and_agony.tar,0,240556
+learn,GPT-4o,0,GPT-4o,verse,english_verse_intense_disgust_revulsion_abhorrence_and_loathing.tar,0,240556
+learn,GPT-4o,0,GPT-4o,verse,english_verse_intense_relief_solace_comfort_and_liberation.tar,0,240556
+learn,ElevenLabs,0,"ElevenLabs v4, en",Xb7hH8MSUJpSbSDYk0k2,raw/audio-00000.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, en",Xb7hH8MSUJpSbSDYk0k2,raw/audio-00000.tar,433152,83024
+exam,ElevenLabs,0,"ElevenLabs v4, es",onwK4e9ZLuTAKqWW03F9,raw/audio-00001.tar,0,83024
+exam,ElevenLabs,0,"ElevenLabs v4, es",onwK4e9ZLuTAKqWW03F9,raw/audio-00001.tar,457728,83024
+learn,ElevenLabs,0,"ElevenLabs v4, nl",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00002.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, nl",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00002.tar,370176,83024
+learn,ElevenLabs,0,"ElevenLabs v4, es",pNInz6obpgDQGcFmaJgB,raw/audio-00003.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, es",pNInz6obpgDQGcFmaJgB,raw/audio-00003.tar,467456,83024
+exam,ElevenLabs,0,"ElevenLabs v4, nl",onwK4e9ZLuTAKqWW03F9,raw/audio-00004.tar,0,83024
+exam,ElevenLabs,0,"ElevenLabs v4, nl",onwK4e9ZLuTAKqWW03F9,raw/audio-00004.tar,365056,83024
+learn,ElevenLabs,0,"ElevenLabs v4, fr",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00005.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, fr",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00005.tar,355328,83024
+learn,ElevenLabs,0,"ElevenLabs v4, es",Xb7hH8MSUJpSbSDYk0k2,raw/audio-00006.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, es",Xb7hH8MSUJpSbSDYk0k2,raw/audio-00006.tar,439808,83024
+exam,ElevenLabs,0,"ElevenLabs v4, nl",goT3UYdM9bhm0n2lmKQx,raw/audio-00007.tar,0,83024
+exam,ElevenLabs,0,"ElevenLabs v4, nl",goT3UYdM9bhm0n2lmKQx,raw/audio-00007.tar,429056,83024
+learn,ElevenLabs,0,"ElevenLabs v4, en",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00008.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, en",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00008.tar,438272,83024
+learn,ElevenLabs,0,"ElevenLabs v4, fr",pNInz6obpgDQGcFmaJgB,raw/audio-00009.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, fr",pNInz6obpgDQGcFmaJgB,raw/audio-00009.tar,402432,83024
+exam,ElevenLabs,0,"ElevenLabs v4, en",onwK4e9ZLuTAKqWW03F9,raw/audio-00010.tar,0,83024
+exam,ElevenLabs,0,"ElevenLabs v4, en",onwK4e9ZLuTAKqWW03F9,raw/audio-00010.tar,512512,83024
+learn,ElevenLabs,0,"ElevenLabs v4, de",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00011.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, de",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00011.tar,356352,83024
+learn,ElevenLabs,0,"ElevenLabs v4, en",pNInz6obpgDQGcFmaJgB,raw/audio-00012.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, en",pNInz6obpgDQGcFmaJgB,raw/audio-00012.tar,357888,83024
+exam,ElevenLabs,0,"ElevenLabs v4, de",onwK4e9ZLuTAKqWW03F9,raw/audio-00013.tar,0,83024
+exam,ElevenLabs,0,"ElevenLabs v4, de",onwK4e9ZLuTAKqWW03F9,raw/audio-00013.tar,451072,83024
+learn,ElevenLabs,0,"ElevenLabs v4, es",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00014.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, es",TX3LPaxmHKxFdv7VOQHJ,raw/audio-00014.tar,451072,83024
+learn,ElevenLabs,0,"ElevenLabs v4, en",pNInz6obpgDQGcFmaJgB,raw/audio-00015.tar,0,83024
+learn,ElevenLabs,0,"ElevenLabs v4, en",pNInz6obpgDQGcFmaJgB,raw/audio-00015.tar,471552,83024
+exam,ElevenLabs,0,"ElevenLabs v4, de",onwK4e9ZLuTAKqWW03F9,raw/audio-00016.tar,0,83024
+exam,ElevenLabs,0,"ElevenLabs v4, de",onwK4e9ZLuTAKqWW03F9,raw/audio-00016.tar,438272,83024
+learn,Gemini,0,Gemini 2.5 Pro,Achernar,Achernar.tar,0,264000
+exam,Gemini,0,Gemini 2.5 Pro,Algenib,Algenib.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Algieba,Algieba.tar,0,264000
+exam,Gemini,0,Gemini 2.5 Pro,Alnilam,Alnilam.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Aoede,Aoede.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Autonoe,Autonoe.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Callirrhoe,Callirrhoe.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Charon,Charon.tar,0,264000
+exam,Gemini,0,Gemini 2.5 Pro,Despina,Despina.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Enceladus,Enceladus.tar,0,264000
+exam,Gemini,0,Gemini 2.5 Pro,Erinome,Erinome.tar,0,264000
+exam,Gemini,0,Gemini 2.5 Pro,Fenrir,Fenrir.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Iapetus,Iapetus.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Kore,Kore.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Laomedeia,Laomedeia.tar,0,264000
+exam,Gemini,0,Gemini 2.5 Pro,Leda,Leda.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Orus,Orus.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Puck,Puck.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Rasalgethi,Rasalgethi.tar,0,264000
+exam,Gemini,0,Gemini 2.5 Pro,Umbriel,Umbriel.tar,0,264000
+learn,Gemini,0,Gemini 2.5 Pro,Zephyr,Zephyr.tar,0,264000
+exam,VoiceHub,0,bark,bark,audio_shards/bark.tar,0,626620
+learn,VoiceHub,0,chatterbox,chatterbox,audio_shards/chatterbox.tar,0,326038
+learn,VoiceHub,0,conversationtts,conversationtts,audio_shards/conversationtts.tar,0,484294
+learn,VoiceHub,0,cosyvoice,cosyvoice,audio_shards/cosyvoice.tar,0,383198
+learn,VoiceHub,0,csm,csm,audio_shards/csm.tar,0,421037
+exam,VoiceHub,0,dia,dia,audio_shards/dia.tar,0,780000
+exam,VoiceHub,0,echo,echo,audio_shards/echo.tar,0,780000
+learn,VoiceHub,0,f5tts,f5tts,audio_shards/f5tts.tar,0,349133
+learn,VoiceHub,0,fishtts,fishtts,audio_shards/fishtts.tar,0,744546
+learn,VoiceHub,0,gptsovits,gptsovits,audio_shards/gptsovits.tar,0,457236
+exam,VoiceHub,0,higgstts,higgstts,audio_shards/higgstts.tar,0,406194
+learn,VoiceHub,0,inflecttts,inflecttts,audio_shards/inflecttts.tar,0,380164
+exam,VoiceHub,0,kokoro,kokoro,audio_shards/kokoro.tar,0,430831
+learn,VoiceHub,0,llasa,llasa,audio_shards/llasa.tar,0,437778
+learn,VoiceHub,0,melotts,melotts,audio_shards/melotts.tar,0,780000
+learn,VoiceHub,0,mosstts,mosstts,audio_shards/mosstts.tar,0,557275
+learn,VoiceHub,0,neutts,neutts,audio_shards/neutts.tar,0,416808
+learn,VoiceHub,0,omnivoice,omnivoice,audio_shards/omnivoice.tar,0,413616
+exam,VoiceHub,0,openvoice,openvoice,audio_shards/openvoice.tar,0,427144
+learn,VoiceHub,0,orpheustts,orpheustts,audio_shards/orpheustts.tar,0,476457
+exam,VoiceHub,0,outetts,outetts,audio_shards/outetts.tar,0,479066
+learn,VoiceHub,0,parlertts,parlertts,audio_shards/parlertts.tar,0,686784
+learn,VoiceHub,0,qwen3tts,qwen3tts,audio_shards/qwen3tts.tar,0,502626
+exam,VoiceHub,0,speecht5,speecht5,audio_shards/speecht5.tar,0,255992
+exam,VoiceHub,0,styletts2,styletts2,audio_shards/styletts2.tar,0,471170
+exam,VoiceHub,0,supertonic,supertonic,audio_shards/supertonic.tar,0,780000
+learn,VoiceHub,0,vibevoice,vibevoice,audio_shards/vibevoice.tar,0,460478
+learn,VoiceHub,0,vits,vits,audio_shards/vits.tar,0,293802
+exam,VoiceHub,0,voxcpm,voxcpm,audio_shards/voxcpm.tar,0,728250
+learn,VoiceHub,0,vui,vui,audio_shards/vui.tar,0,498218
+learn,VoiceHub,0,xtts,xtts,audio_shards/xtts.tar,0,383474
+learn,VoiceHub,0,zonos,zonos,audio_shards/zonos.tar,0,740168
+learn,VoiceHub,0,zonos2,zonos2,audio_shards/zonos2.tar,0,651039
+exam,Trelis,0,elevenlabs,elevenlabs 0,data/train-00000-of-00001.parquet#0,0,0
+exam,Trelis,0,elevenlabs,elevenlabs 1,data/train-00000-of-00001.parquet#1,0,0
+exam,Trelis,0,elevenlabs,elevenlabs 2,data/train-00000-of-00001.parquet#2,0,0
+exam,Trelis,0,elevenlabs,elevenlabs 3,data/train-00000-of-00001.parquet#3,0,0
+exam,Trelis,0,gpt-4o-mini-tts,gpt-4o-mini-tts 0,data/train-00000-of-00001.parquet#0,0,0
+exam,Trelis,0,gpt-4o-mini-tts,gpt-4o-mini-tts 1,data/train-00000-of-00001.parquet#1,0,0
+exam,Trelis,0,gpt-4o-mini-tts,gpt-4o-mini-tts 2,data/train-00000-of-00001.parquet#2,0,0
+exam,Trelis,0,gpt-4o-mini-tts,gpt-4o-mini-tts 3,data/train-00000-of-00001.parquet#3,0,0
+exam,Trelis,0,cartesia-sonic-3,cartesia-sonic-3 0,data/train-00000-of-00001.parquet#0,0,0
+exam,Trelis,0,cartesia-sonic-3,cartesia-sonic-3 1,data/train-00000-of-00001.parquet#1,0,0
+exam,Trelis,0,cartesia-sonic-3,cartesia-sonic-3 2,data/train-00000-of-00001.parquet#2,0,0
+exam,Trelis,0,cartesia-sonic-3,cartesia-sonic-3 3,data/train-00000-of-00001.parquet#3,0,0
+exam,Trelis,0,gemini-flash-tts,gemini-flash-tts 0,data/train-00000-of-00001.parquet#0,0,0
+exam,Trelis,0,gemini-flash-tts,gemini-flash-tts 1,data/train-00000-of-00001.parquet#1,0,0
+exam,Trelis,0,gemini-flash-tts,gemini-flash-tts 2,data/train-00000-of-00001.parquet#2,0,0
+exam,Trelis,0,gemini-flash-tts,gemini-flash-tts 3,data/train-00000-of-00001.parquet#3,0,0
+exam,Trelis,0,gemini-pro-tts,gemini-pro-tts 0,data/train-00000-of-00001.parquet#0,0,0
+exam,Trelis,0,gemini-pro-tts,gemini-pro-tts 1,data/train-00000-of-00001.parquet#1,0,0
+exam,Trelis,0,gemini-pro-tts,gemini-pro-tts 2,data/train-00000-of-00001.parquet#2,0,0
+exam,Trelis,0,gemini-pro-tts,gemini-pro-tts 3,data/train-00000-of-00001.parquet#3,0,0
+exam,Trelis,0,mistral,mistral 0,data/train-00000-of-00001.parquet#0,0,0
+exam,Trelis,0,mistral,mistral 1,data/train-00000-of-00001.parquet#1,0,0
+exam,Trelis,0,mistral,mistral 2,data/train-00000-of-00001.parquet#2,0,0
+exam,Trelis,0,mistral,mistral 3,data/train-00000-of-00001.parquet#3,0,0
+exam,Trelis,0,orpheus,orpheus 0,data/train-00000-of-00001.parquet#0,0,0
+exam,Trelis,0,orpheus,orpheus 1,data/train-00000-of-00001.parquet#1,0,0
+exam,Trelis,0,orpheus,orpheus 2,data/train-00000-of-00001.parquet#2,0,0
+exam,Trelis,0,orpheus,orpheus 3,data/train-00000-of-00001.parquet#3,0,0
+exam,Trelis,0,kokoro,kokoro 0,data/train-00000-of-00001.parquet#0,0,0
+exam,Trelis,0,kokoro,kokoro 1,data/train-00000-of-00001.parquet#1,0,0
+exam,Trelis,0,kokoro,kokoro 2,data/train-00000-of-00001.parquet#2,0,0
+exam,Trelis,0,kokoro,kokoro 3,data/train-00000-of-00001.parquet#3,0,0
+exam,Trelis,0,chatterbox,chatterbox 0,data/train-00000-of-00001.parquet#0,0,0
+exam,Trelis,0,chatterbox,chatterbox 1,data/train-00000-of-00001.parquet#1,0,0
+exam,Trelis,0,chatterbox,chatterbox 2,data/train-00000-of-00001.parquet#2,0,0
+exam,Trelis,0,chatterbox,chatterbox 3,data/train-00000-of-00001.parquet#3,0,0
+learn,Videos,0,Sora 2,video 1,video_001/video_001_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 2,video_002/video_002_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 3,video_003/video_003_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 4,video_004/video_004_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 5,video_005/video_005_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 6,video_006/video_006_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 7,video_007/video_007_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 8,video_008/video_008_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 9,video_009/video_009_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 10,video_010/video_010_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 11,video_011/video_011_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 12,video_012/video_012_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 13,video_013/video_013_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 14,video_014/video_014_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 15,video_015/video_015_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 16,video_016/video_016_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 17,video_017/video_017_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 18,video_018/video_018_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 19,video_019/video_019_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 20,video_020/video_020_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 21,video_021/video_021_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 22,video_022/video_022_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 23,video_023/video_023_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 24,video_024/video_024_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 25,video_025/video_025_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 26,video_026/video_026_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 27,video_027/video_027_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 28,video_028/video_028_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 29,video_029/video_029_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 30,video_030/video_030_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 31,video_031/video_031_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 32,video_032/video_032_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 33,video_033/video_033_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 34,video_034/video_034_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 35,video_035/video_035_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 36,video_036/video_036_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 37,video_037/video_037_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 38,video_038/video_038_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 39,video_039/video_039_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 40,video_040/video_040_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 41,video_041/video_041_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 42,video_042/video_042_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 43,video_043/video_043_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 44,video_044/video_044_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 45,video_045/video_045_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 46,video_046/video_046_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 47,video_047/video_047_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 48,video_048/video_048_audio.mp3,0,125000
+learn,Videos,0,Sora 2,video 49,video_049/video_049_audio.mp3,0,125000
+exam,Videos,0,Sora 2,video 50,video_050/video_050_audio.mp3,0,125000
+exam,YODAS,1,person,data/ar000/audio/00000002.tar.gz,data/ar000/audio/00000002.tar.gz,0,190000
+learn,YODAS,1,person,data/ar000/audio/00000008.tar.gz,data/ar000/audio/00000008.tar.gz,0,190000
+learn,YODAS,1,person,data/ar000/audio/00000013.tar.gz,data/ar000/audio/00000013.tar.gz,0,190000
+learn,YODAS,1,person,data/ar000/audio/00000018.tar.gz,data/ar000/audio/00000018.tar.gz,0,190000
+learn,YODAS,1,person,data/ar000/audio/00000024.tar.gz,data/ar000/audio/00000024.tar.gz,0,190000
+exam,YODAS,1,person,data/ar000/audio/00000029.tar.gz,data/ar000/audio/00000029.tar.gz,0,190000
+learn,YODAS,1,person,data/fr000/audio/00000015.tar.gz,data/fr000/audio/00000015.tar.gz,0,190000
+learn,YODAS,1,person,data/fr000/audio/00000045.tar.gz,data/fr000/audio/00000045.tar.gz,0,190000
+learn,YODAS,1,person,data/fr000/audio/00000075.tar.gz,data/fr000/audio/00000075.tar.gz,0,190000
+exam,YODAS,1,person,data/fr000/audio/00000105.tar.gz,data/fr000/audio/00000105.tar.gz,0,190000
+learn,YODAS,1,person,data/fr000/audio/00000136.tar.gz,data/fr000/audio/00000136.tar.gz,0,190000
+learn,YODAS,1,person,data/fr000/audio/00000166.tar.gz,data/fr000/audio/00000166.tar.gz,0,190000
+exam,YODAS,1,person,data/fr000/audio/00000196.tar.gz,data/fr000/audio/00000196.tar.gz,0,190000
+learn,YODAS,1,person,data/fr000/audio/00000226.tar.gz,data/fr000/audio/00000226.tar.gz,0,190000
+learn,YODAS,1,person,data/en000/audio/00000025.tar.gz,data/en000/audio/00000025.tar.gz,0,190000
+learn,YODAS,1,person,data/en000/audio/00000075.tar.gz,data/en000/audio/00000075.tar.gz,0,190000
+learn,YODAS,1,person,data/en000/audio/00000125.tar.gz,data/en000/audio/00000125.tar.gz,0,190000
+exam,YODAS,1,person,data/en000/audio/00000175.tar.gz,data/en000/audio/00000175.tar.gz,0,190000
+learn,YODAS,1,person,data/en000/audio/00000225.tar.gz,data/en000/audio/00000225.tar.gz,0,190000
+learn,YODAS,1,person,data/en000/audio/00000275.tar.gz,data/en000/audio/00000275.tar.gz,0,190000
+exam,YODAS,1,person,data/en000/audio/00000325.tar.gz,data/en000/audio/00000325.tar.gz,0,190000
+exam,YODAS,1,person,data/en000/audio/00000375.tar.gz,data/en000/audio/00000375.tar.gz,0,190000
+learn,YODAS,1,person,data/en000/audio/00000425.tar.gz,data/en000/audio/00000425.tar.gz,0,190000
+learn,YODAS,1,person,data/en000/audio/00000475.tar.gz,data/en000/audio/00000475.tar.gz,0,190000
+learn,YODAS,1,person,data/es000/audio/00000047.tar.gz,data/es000/audio/00000047.tar.gz,0,190000
+exam,YODAS,1,person,data/es000/audio/00000142.tar.gz,data/es000/audio/00000142.tar.gz,0,190000
+exam,YODAS,1,person,data/es000/audio/00000236.tar.gz,data/es000/audio/00000236.tar.gz,0,190000
+learn,YODAS,1,person,data/es000/audio/00000331.tar.gz,data/es000/audio/00000331.tar.gz,0,190000
+exam,YODAS,1,person,data/de000/audio/00000037.tar.gz,data/de000/audio/00000037.tar.gz,0,190000
+learn,YODAS,1,person,data/de000/audio/00000113.tar.gz,data/de000/audio/00000113.tar.gz,0,190000
+learn,YODAS,1,person,data/de000/audio/00000188.tar.gz,data/de000/audio/00000188.tar.gz,0,190000
+learn,YODAS,1,person,data/de000/audio/00000264.tar.gz,data/de000/audio/00000264.tar.gz,0,190000
+exam,YODAS,1,person,data/it000/audio/00000018.tar.gz,data/it000/audio/00000018.tar.gz,0,190000
+learn,YODAS,1,person,data/it000/audio/00000055.tar.gz,data/it000/audio/00000055.tar.gz,0,190000
+learn,YODAS,1,person,data/it000/audio/00000092.tar.gz,data/it000/audio/00000092.tar.gz,0,190000
+learn,YODAS,1,person,data/it000/audio/00000129.tar.gz,data/it000/audio/00000129.tar.gz,0,190000
+learn,YODAS,1,person,data/ru000/audio/00000083.tar.gz,data/ru000/audio/00000083.tar.gz,0,190000
+exam,YODAS,1,person,data/ru000/audio/00000250.tar.gz,data/ru000/audio/00000250.tar.gz,0,190000
+learn,YODAS,1,person,data/ru000/audio/00000416.tar.gz,data/ru000/audio/00000416.tar.gz,0,190000
+learn,YODAS,1,person,data/pt000/audio/00000027.tar.gz,data/pt000/audio/00000027.tar.gz,0,190000
+learn,YODAS,1,person,data/pt000/audio/00000082.tar.gz,data/pt000/audio/00000082.tar.gz,0,190000
+learn,YODAS,1,person,data/pt000/audio/00000136.tar.gz,data/pt000/audio/00000136.tar.gz,0,190000
+exam,YODAS,1,person,data/tr000/audio/00000010.tar.gz,data/tr000/audio/00000010.tar.gz,0,190000
+learn,YODAS,1,person,data/tr000/audio/00000032.tar.gz,data/tr000/audio/00000032.tar.gz,0,190000
+learn,YODAS,1,person,data/tr000/audio/00000053.tar.gz,data/tr000/audio/00000053.tar.gz,0,190000
+exam,YODAS,1,person,data/hi000/audio/00000008.tar.gz,data/hi000/audio/00000008.tar.gz,0,190000
+exam,YODAS,1,person,data/hi000/audio/00000026.tar.gz,data/hi000/audio/00000026.tar.gz,0,190000
+exam,YODAS,1,person,data/hi000/audio/00000043.tar.gz,data/hi000/audio/00000043.tar.gz,0,190000
+learn,FLEURS,1,person,ar_eg dev,data/ar_eg/audio/dev.tar.gz,0,230000
+learn,FLEURS,1,person,ar_eg test,data/ar_eg/audio/test.tar.gz,0,230000
+learn,FLEURS,1,person,fr_fr dev,data/fr_fr/audio/dev.tar.gz,0,230000
+exam,FLEURS,1,person,fr_fr test,data/fr_fr/audio/test.tar.gz,0,230000
+exam,FLEURS,1,person,en_us dev,data/en_us/audio/dev.tar.gz,0,230000
+learn,FLEURS,1,person,en_us test,data/en_us/audio/test.tar.gz,0,230000
+exam,FLEURS,1,person,es_419 dev,data/es_419/audio/dev.tar.gz,0,230000
+exam,FLEURS,1,person,es_419 test,data/es_419/audio/test.tar.gz,0,230000
+learn,FLEURS,1,person,de_de dev,data/de_de/audio/dev.tar.gz,0,230000
+exam,FLEURS,1,person,de_de test,data/de_de/audio/test.tar.gz,0,230000
+learn,FLEURS,1,person,it_it dev,data/it_it/audio/dev.tar.gz,0,230000
+learn,FLEURS,1,person,it_it test,data/it_it/audio/test.tar.gz,0,230000
+learn,FLEURS,1,person,ru_ru dev,data/ru_ru/audio/dev.tar.gz,0,230000
+learn,FLEURS,1,person,ru_ru test,data/ru_ru/audio/test.tar.gz,0,230000
+exam,FLEURS,1,person,pt_br dev,data/pt_br/audio/dev.tar.gz,0,230000
+learn,FLEURS,1,person,pt_br test,data/pt_br/audio/test.tar.gz,0,230000
+learn,FLEURS,1,person,tr_tr dev,data/tr_tr/audio/dev.tar.gz,0,230000
+learn,FLEURS,1,person,tr_tr test,data/tr_tr/audio/test.tar.gz,0,230000
+exam,FLEURS,1,person,hi_in dev,data/hi_in/audio/dev.tar.gz,0,230000
+learn,FLEURS,1,person,hi_in test,data/hi_in/audio/test.tar.gz,0,230000
+learn,FLEURS,1,person,sw_ke dev,data/sw_ke/audio/dev.tar.gz,0,230000
+learn,FLEURS,1,person,sw_ke test,data/sw_ke/audio/test.tar.gz,0,230000
+learn,FLEURS,1,person,cmn_hans_cn dev,data/cmn_hans_cn/audio/dev.tar.gz,0,230000
+exam,FLEURS,1,person,cmn_hans_cn test,data/cmn_hans_cn/audio/test.tar.gz,0,230000

@@ -1,0 +1,13 @@
+{
+  "address": "https://github.com/amen-hadded/is-this-voice-real/releases/download/models-1",
+  "files": {
+    "max": {
+      "bytes": 182087120,
+      "sha256": "f71f2dec53828c6136391187b8aa4c5bdad04f9a4c785f85d40c1a062173ce33"
+    },
+    "xl": {
+      "bytes": 81257610,
+      "sha256": "6dda644d77d4cbdf5d38281553324865508445214d4e8e8aabaf9759231b9c08"
+    }
+  }
+}

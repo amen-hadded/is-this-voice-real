@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice check</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 data-text="title"></h1>
+      <p data-text="tagline"></p>
+    </div>
+    <div class="languages" role="group" aria-label="Language / Langue">
+      <button type="button" lang="en" data-language="en">English</button>
+      <button type="button" lang="fr" data-language="fr">Français</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="sources" role="group" aria-labelledby="sources-title">
+      <h2 id="sources-title" data-text="sources"></h2>
+      <button type="button" id="microphone" data-text="microphone"></button>
+      <button type="button" id="computer" data-text="computer"></button>
+      <button type="button" id="recording" data-text="recording"></button>
+      <input type="file" id="file" accept="audio/*,video/*" tabindex="-1" aria-hidden="true">
+      <button type="button" id="learn" aria-expanded="false" aria-controls="study" data-text="learn"></button>
+      <label id="devices" hidden><span data-text="device"></span> <select id="device"></select></label>
+      <button type="button" id="stop" data-text="stop" hidden></button>
+    </div>
+
+    <section id="study" class="panel" aria-labelledby="learn" hidden>
+      <p id="study-state" role="status"></p>
+      <div id="study-heard">
+        <progress id="study-bar" max="16" value="0"></progress>
+        <span id="study-seconds"></span>
+        <span id="study-before"></span>
+      </div>
+      <form id="study-form">
+        <label><span data-text="name"></span> <input id="study-name" maxlength="60" autocomplete="off" list="names"></label>
+        <div id="study-sources" role="group" aria-labelledby="study-speaks">
+          <span id="study-speaks" data-text="aiSpeaks"></span>
+          <button value="microphone" data-text="nearMicrophone"></button>
+          <button value="computer" data-text="onComputer"></button>
+          <button value="recording" data-text="inRecording"></button>
+        </div>
+        <button type="button" id="study-end" data-text="endLesson"></button>
+        <button type="button" id="study-again" data-text="anotherVoice"></button>
+      </form>
+      <datalist id="names"></datalist>
+      <template id="voice"><li><b></b><span></span><button type="button"></button></li></template>
+      <ul id="study-voices" class="voices"></ul>
+      <p class="note" id="study-note"></p>
+    </section>
+
+    <div class="answer" id="answer">
+      <div role="status">
+        <p id="verdict"></p>
+        <p id="explanation"></p>
+      </div>
+      <p id="measured"></p>
+    </div>
+
+    <details id="lesson" class="panel" hidden>
+      <summary data-text="lesson"></summary>
+      <p id="moment-learnt"></p>
+      <form id="teach">
+        <label><span data-text="part"></span>
+          <select id="part">
+            <option value="10" data-text="last10"></option>
+            <option value="30" data-text="last30"></option>
+            <option value="Infinity" data-text="everything"></option>
+          </select>
+        </label>
+        <label><span data-text="name"></span> <input id="name" maxlength="60" autocomplete="off" required></label>
+        <button value="machine" data-text="isMachine"></button>
+        <button value="person" data-text="isPerson"></button>
+      </form>
+      <p id="learnt" role="status"></p>
+      <div id="known" hidden>
+        <h2 data-text="taught"></h2>
+        <ul id="taught" class="voices"></ul>
+      </div>
+      <p class="note" id="lesson-note" data-text="lessonNote"></p>
+    </details>
+
+    <figure>
+      <canvas id="strip" role="img"></canvas>
+      <figcaption id="moment" data-text="legend"></figcaption>
+    </figure>
+    <audio id="player" controls hidden></audio>
+
+    <dl>
+      <div><dt data-text="heard"></dt><dd id="heard"></dd></div>
+      <div><dt data-text="scored"></dt><dd id="scored"></dd></div>
+      <div><dt data-text="delay"></dt><dd id="delay"></dd></div>
+      <div><dt data-text="model"></dt><dd id="model"></dd></div>
+    </dl>
+
+    <section id="journal" hidden>
+      <h2 data-text="journal"></h2>
+      <ol id="changes"></ol>
+      <button type="button" id="save" data-text="save"></button>
+      <button type="button" id="save-sound" data-text="saveSound" hidden></button>
+    </section>
+  </main>
+  <noscript>This page needs JavaScript. Cette page a besoin de JavaScript.</noscript>
+</body>
+</html>

@@ -1,0 +1,475 @@
+part,stage,collection,file,group,place,real,system,clip
+learn,1,ASVspoof5,3,10,0,0,A22,E_0000174376
+learn,2,ASVspoof5,170,14,0,0,A22,E_0008524239
+learn,1,ASVspoof5,3,1,0,0,A27,E_0000159904
+learn,2,ASVspoof5,90,29,0,0,A27,E_0004550385
+learn,1,ASVspoof5,3,15,0,0,A23,E_0000181619
+learn,2,ASVspoof5,90,32,0,0,A23,E_0004555187
+learn,1,ASVspoof5,3,3,0,1,real,E_0000163101
+learn,2,ASVspoof5,3,8,0,1,real,E_0000171465
+learn,1,ASVspoof5,3,11,0,1,real,E_0000175877
+learn,2,ASVspoof5,3,34,0,1,real,E_0000211838
+learn,1,ASVspoof5,90,3,0,1,real,E_0004511671
+learn,2,ASVspoof5,90,5,0,1,real,E_0004514608
+learn,1,ASVspoof5,90,10,0,1,real,E_0004522182
+learn,2,ASVspoof5,90,15,0,1,real,E_0004529529
+learn,1,ASVspoof5,90,21,0,1,real,E_0004538851
+learn,2,ASVspoof5,90,31,0,1,real,E_0004553806
+learn,1,ASVspoof5,170,0,0,1,real,E_0008503947
+learn,2,ASVspoof5,170,3,0,1,real,E_0008507950
+learn,1,ASVspoof5,170,4,0,1,real,E_0008509298
+learn,2,ASVspoof5,170,15,0,1,real,E_0008525799
+learn,1,ASVspoof5,3,17,0,0,A28,E_0000184969
+learn,2,ASVspoof5,170,8,0,0,A28,E_0008515395
+learn,1,ASVspoof5,3,31,0,0,A32,E_0000206959
+learn,2,ASVspoof5,90,14,0,0,A32,E_0004528102
+learn,1,ASVspoof5,3,16,0,0,A20,E_0000183219
+learn,2,ASVspoof5,170,19,0,0,A20,E_0008531800
+learn,1,ASVspoof5,3,18,0,0,A31,E_0000186401
+learn,2,ASVspoof5,170,2,0,0,A31,E_0008506431
+learn,1,ASVspoof5,3,30,0,0,A18,E_0000205412
+learn,2,ASVspoof5,170,28,0,0,A18,E_0008545252
+learn,1,ASVspoof5,3,19,0,0,A21,E_0000188294
+learn,2,ASVspoof5,170,10,0,0,A21,E_0008518285
+learn,1,ASVspoof5,3,20,0,0,A19,E_0000190027
+learn,2,ASVspoof5,170,29,0,0,A19,E_0008546547
+learn,1,ASVspoof5,3,23,0,0,A26,E_0000194478
+learn,2,ASVspoof5,170,11,0,0,A26,E_0008519880
+learn,1,ASVspoof5,3,26,0,0,A30,E_0000199014
+learn,2,ASVspoof5,170,32,0,0,A30,E_0008551010
+learn,1,ASVspoof5,3,28,0,0,A17,E_0000202170
+learn,2,ASVspoof5,90,34,0,0,A17,E_0004557989
+learn,1,ASVspoof5,90,0,0,0,A29,E_0004507339
+learn,2,ASVspoof5,170,13,0,0,A29,E_0008522830
+learn,1,ASVspoof5,90,16,0,0,A24,E_0004531174
+learn,2,ASVspoof5,170,33,0,0,A24,E_0008552416
+learn,1,ASVspoof5,90,26,0,0,A25,E_0004545904
+learn,2,ASVspoof5,170,12,0,0,A25,E_0008521450
+learn,1,ASVspoof2021_DF,10,0,0,1,real,DF_E_2375579
+learn,2,ASVspoof2021_DF,10,37,0,1,real,DF_E_2393926
+learn,1,ASVspoof2021_DF,10,38,0,1,real,DF_E_2394422
+learn,2,ASVspoof2021_DF,10,76,0,1,real,DF_E_2413070
+learn,1,ASVspoof2021_DF,10,1,0,0,A14 asvspoof,DF_E_2376140
+learn,2,ASVspoof2021_DF,10,2,0,0,Task1-team17 vcc2020,DF_E_2376604
+learn,1,ASVspoof2021_DF,10,21,0,0,HUB-N14 vcc2018,DF_E_2385850
+learn,2,ASVspoof2021_DF,10,4,0,0,A19 asvspoof,DF_E_2377483
+learn,1,ASVspoof2021_DF,10,6,0,0,HUB-N10 vcc2018,DF_E_2378446
+learn,2,ASVspoof2021_DF,10,7,0,0,SPO-N04 vcc2018,DF_E_2378891
+learn,1,ASVspoof2021_DF,10,8,0,0,Task2-team07 vcc2020,DF_E_2379391
+learn,2,ASVspoof2021_DF,10,9,0,0,HUB-D03 vcc2018,DF_E_2379824
+learn,1,ASVspoof2021_DF,10,34,0,0,HUB-N09 vcc2018,DF_E_2392291
+learn,2,ASVspoof2021_DF,10,36,0,0,HUB-N08 vcc2018,DF_E_2393375
+learn,1,ASVspoof2021_DF,10,69,0,0,A18 asvspoof,DF_E_2409589
+learn,2,ASVspoof2021_DF,10,51,0,0,SPO-N12 vcc2018,DF_E_2400760
+learn,1,ASVspoof2021_DF,10,14,0,0,Task1-team23 vcc2020,DF_E_2382396
+learn,2,ASVspoof2021_DF,10,15,0,0,Task2-team24 vcc2020,DF_E_2382876
+learn,1,ASVspoof2021_DF,10,19,0,0,Task2-team11 vcc2020,DF_E_2384944
+learn,2,ASVspoof2021_DF,10,17,0,0,SPO-N16 vcc2018,DF_E_2383951
+learn,1,ASVspoof2021_DF,10,18,0,0,Task2-team16 vcc2020,DF_E_2384416
+learn,2,ASVspoof2021_DF,10,20,0,0,Task1-team14 vcc2020,DF_E_2385398
+learn,1,ASVspoof2021_DF,10,53,0,0,Task2-team26 vcc2020,DF_E_2401613
+learn,2,ASVspoof2021_DF,10,23,0,0,Task1-team20 vcc2020,DF_E_2386848
+learn,1,ASVspoof2021_DF,10,57,0,0,Task1-team33 vcc2020,DF_E_2403516
+learn,2,ASVspoof2021_DF,10,26,0,0,HUB-N05 vcc2018,DF_E_2388359
+learn,1,ASVspoof2021_DF,10,27,0,0,Task2-team10 vcc2020,DF_E_2388821
+learn,2,ASVspoof2021_DF,10,28,0,0,Task1-team12 vcc2020,DF_E_2389316
+learn,1,ASVspoof2021_DF,10,29,0,0,SPO-N18 vcc2018,DF_E_2389842
+learn,2,ASVspoof2021_DF,10,70,0,0,SPO-N10 vcc2018,DF_E_2410118
+learn,1,ASVspoof2021_DF,10,31,0,0,Task1-team06 vcc2020,DF_E_2390837
+learn,2,ASVspoof2021_DF,10,41,0,0,A16 asvspoof,DF_E_2395903
+learn,1,ASVspoof2021_DF,10,33,0,0,A11 asvspoof,DF_E_2391776
+learn,2,ASVspoof2021_DF,10,35,0,0,Task2-team02 vcc2020,DF_E_2392793
+learn,1,ASVspoof2021_DF,10,39,0,0,HUB-N18 vcc2018,DF_E_2394877
+learn,2,ASVspoof2021_DF,10,40,0,0,A08 asvspoof,DF_E_2395408
+learn,1,ASVspoof2021_DF,10,42,0,0,HUB-D04 vcc2018,DF_E_2396413
+learn,2,ASVspoof2021_DF,10,43,0,0,Task1-team19 vcc2020,DF_E_2396936
+learn,1,ASVspoof2021_DF,10,44,0,0,A17 asvspoof,DF_E_2397360
+learn,2,ASVspoof2021_DF,10,45,0,0,Task1-team09 vcc2020,DF_E_2397875
+learn,1,ASVspoof2021_DF,10,65,0,0,HUB-N13 vcc2018,DF_E_2407499
+learn,2,ASVspoof2021_DF,10,47,0,0,HUB-B01 vcc2018,DF_E_2398923
+learn,1,ASVspoof2021_DF,10,48,0,0,Task1-team08 vcc2020,DF_E_2399377
+learn,2,ASVspoof2021_DF,10,50,0,0,Task2-team22 vcc2020,DF_E_2400276
+learn,1,ASVspoof2021_DF,10,52,0,0,Task1-team26 vcc2020,DF_E_2401229
+learn,2,ASVspoof2021_DF,10,54,0,0,SPO-N11 vcc2018,DF_E_2402085
+learn,1,ASVspoof2021_DF,10,56,0,0,Task2-team18 vcc2020,DF_E_2403075
+learn,2,ASVspoof2021_DF,10,58,0,0,Task1-team25 vcc2020,DF_E_2403923
+learn,1,ASVspoof2021_DF,10,59,0,0,HUB-N07 vcc2018,DF_E_2404405
+learn,2,ASVspoof2021_DF,10,60,0,0,A10 asvspoof,DF_E_2404925
+learn,1,ASVspoof2021_DF,10,61,0,0,HUB-N12 vcc2018,DF_E_2405503
+learn,2,ASVspoof2021_DF,10,62,0,0,SPO-N17 vcc2018,DF_E_2405980
+learn,1,ASVspoof2021_DF,10,63,0,0,HUB-N15 vcc2018,DF_E_2406438
+learn,2,ASVspoof2021_DF,10,64,0,0,HUB-D01 vcc2018,DF_E_2406950
+learn,1,ASVspoof2021_DF,10,66,0,0,Task1-team27 vcc2020,DF_E_2408080
+learn,2,ASVspoof2021_DF,10,67,0,0,Task2-team20 vcc2020,DF_E_2408567
+learn,1,ASVspoof2021_DF,10,73,0,0,Task1-team24 vcc2020,DF_E_2411546
+learn,2,ASVspoof2021_DF,10,74,0,0,Task2-team31 vcc2020,DF_E_2412058
+learn,1,ASVspoof2021_DF,10,75,0,0,HUB-N03 vcc2018,DF_E_2412549
+learn,1,RuASD,0,0,0,0,fake 11labs,raw_fake_11labs_00aa259c47e0475d05ecf9492f87a6b6
+learn,2,RuASD,0,18,0,0,fake TeraTTS,raw_fake_TeraTTS_80431dad33b20e1231e88fb3614f5372
+learn,1,RuASD,1,19,0,0,fake bark_small_tts,raw_fake_bark_small_tts_7f970b8bb4ba3a8b981459d7d09fdbe4
+learn,2,RuASD,2,12,0,0,fake coquiTTS,raw_fake_coquiTTS_7b61aa51939a353ae601599a56d6fc90
+learn,1,RuASD,2,35,0,0,fake espeech_podcaster,raw_fake_espeech_podcaster_7f6252ff1638a6c3ffec39a6edb61ed5
+learn,2,RuASD,3,7,0,0,fake espeech_rl-v1,raw_fake_espeech_rl-v1_659328e003f3fdb60f832cb29c3a10c4
+learn,1,RuASD,3,17,0,0,fake espeech_rl-v2,raw_fake_espeech_rl-v2_6926632b4482a962155bd5dd0d12de1a
+learn,2,RuASD,3,27,0,0,fake espeech_sft-256k,raw_fake_espeech_sft-256k_6b8291a051cb8d50f34f3d453b3c7567
+learn,1,RuASD,4,0,0,0,fake espeech_sft-95k,raw_fake_espeech_sft-95k_729b0bab7ee034b2b13daf5b1601553a
+learn,2,RuASD,4,10,0,0,fake fishsTTS,raw_fake_fishsTTS_890a87f08a783d4bb550bade03ca7668
+learn,1,RuASD,4,18,0,0,fake g2pTTS,raw_fake_g2pTTS_7701c88d480c6407517771ff85b787fc
+learn,2,RuASD,5,7,0,0,fake girl_nice,raw_fake_girl_nice_76e498ee29d95f8209d962ace344b5a7
+learn,1,RuASD,6,10,0,0,fake glados,raw_fake_glados_7e6e229d853e0b91aadb90e03c030d58
+learn,2,RuASD,7,6,0,0,fake glados2,raw_fake_glados2_7ca092f2608559872c0712d210e6eb86
+learn,1,RuASD,8,28,0,0,fake grad_tts,raw_fake_grad_tts_7f5490bef00472add953cdfd59b2cea5
+learn,2,RuASD,10,2,0,0,fake mishaf5TTS,raw_fake_mishaf5TTS_7314c60855a91b8fe4091baed0398503
+learn,1,RuASD,10,21,0,0,fake mms_tts_rus,raw_fake_mms_tts_rus_7bc99c1b72023456d9181fbdf2e47ba6
+learn,2,RuASD,11,35,0,0,fake rfsTTS,raw_fake_rfsTTS_83858e00fcaf091a1f4569eb66d3c252
+learn,1,RuASD,12,22,0,0,fake rhvoiceTTS,raw_fake_rhvoiceTTS_74afee6446c0099b4573c5d4d203cf80
+learn,2,RuASD,12,34,0,0,fake ruxTTS,raw_fake_ruxTTS_83e0c33d91412c98fa2988b88009fbce
+learn,1,RuASD,13,6,0,0,fake sberTTS,raw_fake_sberTTS_7288ec4c37e31ee838883719ecdb3ecc
+learn,2,RuASD,13,24,0,0,fake sf5TTS,raw_fake_sf5TTS_7f3b333b68b1a8d9374c3a4e654dd293
+learn,1,RuASD,14,8,0,0,fake sileroTTS,raw_fake_sileroTTS_79e99cbaf0774e41de8fbcdb35d42af5
+learn,2,RuASD,14,21,0,0,fake t5TTS,raw_fake_t5TTS_7de749f22be37889fea6592119d232ee
+learn,1,RuASD,15,1,0,0,fake tts_ru_free_hf_vits_high_multispeaker,raw_fake_tts_ru_free_hf_vits_high_multispeaker_7bb566ee5ede988653d515dfa4afc12b
+learn,2,RuASD,15,28,0,0,fake tts_ru_free_hf_vits_low_multispeaker,raw_fake_tts_ru_free_hf_vits_low_multispeaker_82a2f384d3929d8884c92338ad952ef6
+learn,1,RuASD,16,8,0,0,fake tts_ru_hifigan_ruslan,raw_fake_tts_ru_hifigan_ruslan_881051687a26f520f6fe031261a99758
+learn,2,RuASD,16,15,0,0,fake tts_transformer-ru-cv7_css10,raw_fake_tts_transformer-ru-cv7_css10_93c74c6823ae09e91d9b1fe395771ece
+learn,1,RuASD,16,29,0,0,fake tts_vits_ru_hf,raw_fake_tts_vits_ru_hf_824a40301a9f60b0dd94b4e2df7c4675
+learn,2,RuASD,17,8,0,0,fake vits2TTS,raw_fake_vits2TTS_7f608f9e04b7bfd52a3f0a2440311013
+learn,1,RuASD,17,18,0,0,fake vkTTS,raw_fake_vkTTS_714c797fa733ac1656ce91ac8b3adadc
+learn,2,RuASD,17,29,0,0,fake vosk-gpt-sovits,raw_fake_vosk-gpt-sovits_78580e50676d456aeed6aa0b6c8beb67
+learn,1,RuASD,18,8,0,0,fake voskTTS,raw_fake_voskTTS_72963b49936aedc122f7e8f4b71c986a
+learn,2,RuASD,19,2,0,0,fake xtts_ru_ipa,raw_fake_xtts_ru_ipa_7d3eecc602fdf8d58015a34b6cde5b85
+learn,1,RuASD,19,26,0,1,real CommonVoice,raw_real_CommonVoice_common_voice_ru_20006364_544cafbf
+learn,2,RuASD,19,37,0,1,real CommonVoice,raw_real_CommonVoice_common_voice_ru_25984638_a1c8ef80
+learn,1,RuASD,20,9,0,1,real CommonVoice,raw_real_CommonVoice_common_voice_ru_38089289_ad38ddb9
+learn,2,RuASD,20,16,0,1,real Deep-Speech,raw_real_Deep-Speech_In89an99O8s_86
+learn,1,RuASD,20,24,0,1,real GOLOS,raw_real_GOLOS_2b2c472414d53c61cf42d445ec77d3a7_7a7804a0
+learn,2,RuASD,21,0,0,1,real GOLOS,raw_real_GOLOS_7c5d9f8a04e50085f3c97044584b8380_37aa6d98
+learn,1,RuASD,21,13,0,1,real GOLOS,raw_real_GOLOS_cf885dc81d2d2a8a11ed914ef37c9d11_3617133d
+learn,2,RuASD,21,22,0,1,real M-AILABS,raw_real_M-AILABS_jizn_gnora_s000063
+learn,1,RuASD,21,28,0,1,real OpenSTT,raw_real_OpenSTT_2_01_0dd6eddbf627
+learn,2,RuASD,21,35,0,1,real OpenSTT,raw_real_OpenSTT_6_1d_f11f468b8308
+learn,1,RuASD,22,3,0,1,real OpenSTT,raw_real_OpenSTT_9_20_40c198802c63
+learn,2,RuASD,22,10,0,1,real OpenSTT,raw_real_OpenSTT_d_48_c417f104dc41
+learn,1,RuASD,22,16,0,1,real RUSLAN,raw_real_RUSLAN_012019_RUSLAN
+learn,2,RuASD,22,19,0,1,real RuLS,raw_real_RuLS_obyknovennayaistoriya_09_goncharov_0367
+learn,1,RuASD,22,21,0,1,real RuLS,raw_real_RuLS_poemi_24_pushkin_0014
+learn,2,RuASD,22,24,0,1,real SOVA-AB,raw_real_SOVA-AB_66f600c6-7b81-4ef3-b7c1-db02dd3dc684
+learn,1,RuASD,22,29,0,1,real SOVA-D,raw_real_SOVA-D_82754629-fce0-4b1e-a644-4c98976a6868
+learn,2,RuASD,22,32,0,1,real SOVA-YT,raw_real_SOVA-YT_2552eeb3-62c4-47c7-99cf-c6a029606560_000074
+learn,1,RuASD,22,34,0,1,real SOVA-YT,raw_real_SOVA-YT_a7a08eb1-2a31-4f2d-adf7-62ff3727ca68_000044
+learn,2,RuASD,22,35,0,1,real SOVA-YT,raw_real_SOVA-YT_db216dc9-a67a-4cfc-9226-e3414a02e69b_000488
+learn,1,CVoiceFake_small,0,6,0,1,de real,de/Bonafide/common_voice_de_38067340.mp3
+learn,2,CVoiceFake_small,0,18,0,1,de real,de/Bonafide/common_voice_de_38163473.mp3
+learn,1,CVoiceFake_small,0,30,0,1,de real,de/Bonafide/common_voice_de_38216562.mp3
+learn,2,CVoiceFake_small,0,42,0,1,de real,de/Bonafide/common_voice_de_38279955.mp3
+learn,1,CVoiceFake_small,0,54,0,1,de real,de/Bonafide/common_voice_de_38350162.mp3
+learn,2,CVoiceFake_small,0,66,0,1,de real,de/Bonafide/common_voice_de_38394785.mp3
+learn,1,CVoiceFake_small,0,79,0,0,de griffin_lim,de/griffin_lim_generated/common_voice_de_38074072_Gen.mp3
+learn,2,CVoiceFake_small,0,92,0,0,de griffin_lim,de/griffin_lim_generated/common_voice_de_38174087_Gen.mp3
+learn,1,CVoiceFake_small,3,16,0,0,de vctk_style_melgan.v1,de/vctk_style_melgan.v1_generated/common_voice_de_38188889_Gen.mp3
+learn,2,CVoiceFake_small,3,48,0,0,de vctk_style_melgan.v1,de/vctk_style_melgan.v1_generated/common_voice_de_38357693_Gen.mp3
+learn,1,CVoiceFake_small,3,73,0,0,de world,de/world_generated/common_voice_de_38094521_Gen.mp3
+learn,2,CVoiceFake_small,3,90,0,0,de world,de/world_generated/common_voice_de_38194477_Gen.mp3
+learn,1,CVoiceFake_small,6,3,0,0,en vctk_parallel_wavegan.v1,en/vctk_parallel_wavegan.v1_generated/common_voice_en_37253846_Gen.mp3
+learn,2,CVoiceFake_small,6,9,0,0,en vctk_parallel_wavegan.v1,en/vctk_parallel_wavegan.v1_generated/common_voice_en_37870562_Gen.mp3
+learn,1,CVoiceFake_small,6,23,0,0,en vctk_style_melgan.v1,en/vctk_style_melgan.v1_generated/common_voice_en_36679436_Gen.mp3
+learn,2,CVoiceFake_small,6,44,0,0,en vctk_style_melgan.v1,en/vctk_style_melgan.v1_generated/common_voice_en_37202935_Gen.mp3
+learn,1,CVoiceFake_small,6,66,0,0,en world,en/world_generated/common_voice_en_36684395_Gen.mp3
+learn,2,CVoiceFake_small,6,87,0,0,en world,en/world_generated/common_voice_en_37197586_Gen.mp3
+learn,1,CVoiceFake_small,7,2,0,1,fr real,fr/Bonafide/common_voice_fr_38032307.mp3
+learn,2,CVoiceFake_small,7,6,0,1,fr real,fr/Bonafide/common_voice_fr_38114208.mp3
+learn,1,CVoiceFake_small,7,11,0,1,fr real,fr/Bonafide/common_voice_fr_38176732.mp3
+learn,2,CVoiceFake_small,7,15,0,1,fr real,fr/Bonafide/common_voice_fr_38261280.mp3
+learn,1,CVoiceFake_small,7,20,0,1,fr real,fr/Bonafide/common_voice_fr_38282330.mp3
+learn,2,CVoiceFake_small,7,24,0,1,fr real,fr/Bonafide/common_voice_fr_38292667.mp3
+learn,1,CVoiceFake_small,7,29,0,1,fr real,fr/Bonafide/common_voice_fr_38336695.mp3
+learn,2,CVoiceFake_small,7,33,0,1,fr real,fr/Bonafide/common_voice_fr_38388184.mp3
+learn,1,CVoiceFake_small,7,44,0,0,fr griffin_lim,fr/griffin_lim_generated/common_voice_fr_38150666_Gen.mp3
+learn,2,CVoiceFake_small,7,62,0,0,fr griffin_lim,fr/griffin_lim_generated/common_voice_fr_38316280_Gen.mp3
+learn,1,CVoiceFake_small,7,78,0,0,fr vctk_multi_band_melgan.v2,fr/vctk_multi_band_melgan.v2_generated/common_voice_fr_38115530_Gen.mp3
+learn,2,CVoiceFake_small,7,92,0,0,fr vctk_multi_band_melgan.v2,fr/vctk_multi_band_melgan.v2_generated/common_voice_fr_38282777_Gen.mp3
+learn,1,CVoiceFake_small,9,3,0,0,fr world,fr/world_generated/common_voice_fr_38292567_Gen.mp3
+learn,2,CVoiceFake_small,9,11,0,0,fr world,fr/world_generated/common_voice_fr_38354273_Gen.mp3
+learn,1,CVoiceFake_small,9,19,0,1,it real,it/Bonafide/common_voice_it_38052736.mp3
+learn,2,CVoiceFake_small,9,25,0,1,it real,it/Bonafide/common_voice_it_38074826.mp3
+learn,1,CVoiceFake_small,9,32,0,1,it real,it/Bonafide/common_voice_it_38146275.mp3
+learn,2,CVoiceFake_small,9,38,0,1,it real,it/Bonafide/common_voice_it_38200904.mp3
+learn,1,CVoiceFake_small,9,45,0,1,it real,it/Bonafide/common_voice_it_38334375.mp3
+learn,2,CVoiceFake_small,9,51,0,1,it real,it/Bonafide/common_voice_it_38388987.mp3
+learn,1,CVoiceFake_small,9,63,0,0,it griffin_lim,it/griffin_lim_generated/common_voice_it_38073841_Gen.mp3
+learn,2,CVoiceFake_small,9,79,0,0,it griffin_lim,it/griffin_lim_generated/common_voice_it_38249347_Gen.mp3
+learn,1,CVoiceFake_small,9,91,0,0,it vctk_multi_band_melgan.v2,it/vctk_multi_band_melgan.v2_generated/common_voice_it_38051143_Gen.mp3
+learn,2,CVoiceFake_small,9,96,0,0,it vctk_multi_band_melgan.v2,it/vctk_multi_band_melgan.v2_generated/common_voice_it_38073704_Gen.mp3
+learn,1,CVoiceFake_small,12,7,0,0,zh-CN griffin_lim,zh-CN/griffin_lim_generated/common_voice_zh-CN_36915869_Gen.mp3
+learn,2,CVoiceFake_small,12,21,0,0,zh-CN griffin_lim,zh-CN/griffin_lim_generated/common_voice_zh-CN_37136065_Gen.mp3
+learn,1,CVoiceFake_small,12,40,0,0,zh-CN vctk_multi_band_melgan.v2,zh-CN/vctk_multi_band_melgan.v2_generated/common_voice_zh-CN_36858715_Gen.mp3
+learn,2,CVoiceFake_small,12,62,0,0,zh-CN vctk_multi_band_melgan.v2,zh-CN/vctk_multi_band_melgan.v2_generated/common_voice_zh-CN_37030120_Gen.mp3
+learn,1,CVoiceFake_small,12,80,0,0,zh-CN vctk_parallel_wavegan.v1,zh-CN/vctk_parallel_wavegan.v1_generated/common_voice_zh-CN_36822762_Gen.mp3
+learn,2,CVoiceFake_small,12,92,0,0,zh-CN vctk_parallel_wavegan.v1,zh-CN/vctk_parallel_wavegan.v1_generated/common_voice_zh-CN_36908878_Gen.mp3
+learn,1,SCDF,20,14,0,0,de_female_f5-tts,de/de_female_f5-tts_124838_656.flac
+learn,2,SCDF,27,12,0,0,de_male_dddm-vc,de/de_male_dddm-vc_28244_543.flac
+learn,1,SCDF,27,27,0,0,de_male_f5-tts,de/de_male_f5-tts_124858_1134.flac
+learn,2,SCDF,38,9,0,0,en_female_f5-tts,en/en_female_f5-tts_125019_1254.flac
+learn,1,SCDF,40,6,0,0,en_female_openvoicev2,en/en_female_openvoicev2_124992_383.flac
+learn,1,SCDF,40,23,0.0,1,en_female_real,en/en_female_real_124736_18.flac
+learn,2,SCDF,40,23,0.175,1,en_female_real,en/en_female_real_124736_18.flac and following
+learn,2,SCDF,40,26,0,0,en_female_xttsv2,en/en_female_xttsv2_1055_1449.flac
+learn,1,SCDF,44,14,0,0,en_male_dddm-vc,en/en_male_dddm-vc_28424_2223.flac
+learn,2,SCDF,49,5,0,0,en_male_openvoicev2,en/en_male_openvoicev2_96656_1750.flac
+learn,1,SCDF,49,12,0.0,1,en_male_real,en/en_male_real_28165_23.flac
+learn,2,SCDF,49,12,0.175,1,en_male_real,en/en_male_real_28165_23.flac and following
+learn,1,SCDF,49,20,0,0,en_male_xttsv2,en/en_male_xttsv2_124743_2461.flac
+learn,1,SCDF,58,1,0.0,1,es_female_real,es/es_female_real_24942_7.flac
+learn,2,SCDF,58,1,0.175,1,es_female_real,es/es_female_real_24942_7.flac and following
+learn,2,SCDF,58,15,0,0,es_female_xttsv2,es/es_female_xttsv2_135491_1225.flac
+learn,1,SCDF,75,2,0,0,fr_female_openvoicev2,fr/fr_female_openvoicev2_96858_599.flac
+learn,1,SCDF,75,6,0.0,1,fr_female_real,fr/fr_female_real_188718_0.flac
+learn,2,SCDF,75,6,0.25,1,fr_female_real,fr/fr_female_real_188718_0.flac and following
+learn,1,SCDF,75,6,0.5,1,fr_female_real,fr/fr_female_real_188718_0.flac and following
+learn,2,SCDF,75,6,0.75,1,fr_female_real,fr/fr_female_real_188718_0.flac and following
+learn,2,SCDF,75,17,0,0,fr_female_xttsv2,fr/fr_female_xttsv2_124801_692.flac
+learn,1,SCDF,82,25,0,0,fr_male_openvoicev2,fr/fr_male_openvoicev2_124767_866.flac
+learn,1,SCDF,83,23,0.0,1,fr_male_real,fr/fr_male_real_124767_7.flac
+learn,2,SCDF,83,23,0.175,1,fr_male_real,fr/fr_male_real_124767_7.flac and following
+learn,2,SCDF,83,26,0,0,fr_male_xttsv2,fr/fr_male_xttsv2_110977_1422.flac
+learn,1,CD-ADD,6,7,0,0,openvoice,dataset_ted/AimeeMullins_2009P/AimeeMullins_2009P_24/openvoice.wav
+learn,2,CD-ADD,6,23,0,0,openvoice,dataset_ted/DanBarber_2010/DanBarber_2010_74/openvoice.wav
+learn,1,CD-ADD,7,19,0,0,openvoice,dataset_ted/MichaelSpecter_2010/MichaelSpecter_2010_132/openvoice.wav
+learn,1,CD-ADD,6,1,0,1,real,dataset_LibriTTS/test-clean/8555/284449/8555_284449_000041_000001/real.wav
+learn,2,CD-ADD,6,2,0,1,real,dataset_LibriTTS/test-clean/8555/292519/8555_292519_000011_000000/real.wav
+learn,1,CD-ADD,6,12,0,1,real,dataset_ted/BillGates_2010/BillGates_2010_119/real.wav
+learn,2,CD-ADD,6,18,0,1,real,dataset_ted/BillGates_2010/BillGates_2010_73/real.wav
+learn,1,CD-ADD,6,20,0,1,real,dataset_ted/DanBarber_2010/DanBarber_2010_156/real.wav
+learn,2,CD-ADD,7,0,0,1,real,dataset_ted/DanielKahneman_2010/DanielKahneman_2010_17/real.wav
+learn,1,CD-ADD,7,1,0,1,real,dataset_ted/DanielKahneman_2010/DanielKahneman_2010_46/real.wav
+learn,2,CD-ADD,7,11,0,1,real,dataset_ted/JamesCameron_2010/JamesCameron_2010_78/real.wav
+learn,1,CD-ADD,7,21,0,1,real,dataset_ted/MichaelSpecter_2010/MichaelSpecter_2010_52/real.wav
+learn,2,CD-ADD,7,22,0,1,real,dataset_ted/MichaelSpecter_2010/MichaelSpecter_2010_74/real.wav
+learn,2,CD-ADD,6,6,0,0,yourTTS,dataset_ted/AimeeMullins_2009P/AimeeMullins_2009P_133/yourTTS.wav
+learn,1,CD-ADD,6,17,0,0,yourTTS,dataset_ted/BillGates_2010/BillGates_2010_56/yourTTS.wav
+learn,2,CD-ADD,7,3,0,0,yourTTS,dataset_ted/DanielKahneman_2010/DanielKahneman_2010_87/yourTTS.wav
+learn,1,CD-ADD,6,25,0,0,seamless,dataset_ted/DanielKahneman_2010/DanielKahneman_2010_136/seamless.wav
+learn,2,CD-ADD,7,6,0,0,seamless,dataset_ted/GaryFlake_2010/GaryFlake_2010_17/seamless.wav
+learn,1,CD-ADD,7,15,0,0,seamless,dataset_ted/JaneMcGonigal_2010/JaneMcGonigal_2010_51/seamless.wav
+learn,2,CD-ADD,6,14,0,0,whisperSpeech,dataset_ted/BillGates_2010/BillGates_2010_161/whisperSpeech.wav
+learn,1,CD-ADD,7,7,0,0,whisperSpeech,dataset_ted/GaryFlake_2010/GaryFlake_2010_39/whisperSpeech.wav
+learn,2,CD-ADD,7,14,0,0,whisperSpeech,dataset_ted/JaneMcGonigal_2010/JaneMcGonigal_2010_35/whisperSpeech.wav
+learn,1,CD-ADD,7,20,0,0,valle,dataset_ted/MichaelSpecter_2010/MichaelSpecter_2010_24/valle.wav
+learn,2,CD-ADD,7,23,0,0,valle,dataset_ted/RobertGupta_2010U/RobertGupta_2010U_11/valle.wav
+learn,1,CFAD,0,17,0,0,fake_clean gl,test_seen_clean/fake_clean/gl/SSB09350373_gl.wav
+learn,2,CFAD,0,40,0,0,fake_clean hifigan,test_seen_clean/fake_clean/hifigan/SSB08710116_hifigan.wav
+learn,1,CFAD,3,2,0,0,fake_clean mbmelgan,test_seen_clean/fake_clean/mbmelgan/SSB12180079_mbmelgan.wav
+learn,2,CFAD,3,22,0,0,fake_clean pwg,test_seen_clean/fake_clean/pwg/SSB07940341_pwg.wav
+learn,1,CFAD,3,42,0,0,fake_clean straight,test_seen_clean/fake_clean/straight/SSB07860062_straight.wav
+learn,2,CFAD,6,5,0,0,fake_clean wavenet,test_seen_clean/fake_clean/wavenet/SSB13770091_wavenet.wav
+learn,1,CFAD,6,15,0,1,real aishell1,test_seen_clean/real_clean/aishell1/BAC009S0767W0121.wav
+learn,2,CFAD,6,27,0,1,real aishell1,test_seen_clean/real_clean/aishell1/BAC009S0903W0393.wav
+learn,1,CFAD,6,38,0,1,real aishell1,test_seen_clean/real_clean/aishell1/BAC009S0913W0165.wav
+learn,2,CFAD,8,4,0,1,real magicread,test_seen_clean/real_clean/magicread/38_5731_20170914203118.wav
+learn,1,CFAD,8,12,0,1,real magicread,test_seen_clean/real_clean/magicread/38_5845_20170916194941.wav
+learn,2,CFAD,8,20,0,1,real magicread,test_seen_clean/real_clean/magicread/5_1838_20170628170742.wav
+learn,1,CFAD,8,30,0,1,real thchs30,test_seen_clean/real_clean/thchs30/C20_699.wav
+learn,2,CFAD,8,40,0,1,real thchs30,test_seen_clean/real_clean/thchs30/D12_999.wav
+learn,1,CFAD,11,14,0,0,fake_clean tacohifigan,test_unseen_clean/fake_clean/tacohifigan/SSB09130061_tacohifigan.wav
+learn,2,CFAD,11,37,0,0,fake_clean world,test_unseen_clean/fake_clean/world/SSB07860311_world.wav
+learn,1,DFADD,0,1,0,0,GradTTS,DATASET_GradTTS/test/p227_101_GradTTS.flac
+learn,2,DFADD,0,4,0,0,GradTTS,DATASET_GradTTS/test/p228_101_GradTTS.flac
+learn,1,DFADD,0,7,0,0,MatchaTTS,DATASET_MatchaTTS/test/p227_101_matcha.wav
+learn,2,DFADD,0,10,0,0,MatchaTTS,DATASET_MatchaTTS/test/p228_101_matcha.wav
+learn,1,DFADD,0,13,0,0,NaturalSpeech2,DATASET_NaturalSpeech2/test/p227_101_NaturalSpeech2.flac
+learn,2,DFADD,0,16,0,0,NaturalSpeech2,DATASET_NaturalSpeech2/test/p228_101_NaturalSpeech2.flac
+learn,1,DFADD,1,0,0,0,PflowTTS,DATASET_PflowTTS/test/p227_079_pflow.wav
+learn,2,DFADD,1,3,0,0,PflowTTS,DATASET_PflowTTS/test/p228_079_pflow.wav
+learn,1,DFADD,1,7,0,0,StyleTTS2,DATASET_StyleTTS2/test/p227_179_StyleTTS2.flac
+learn,2,DFADD,1,9,0,0,StyleTTS2,DATASET_StyleTTS2/test/p228_079_StyleTTS2.flac
+learn,1,DFADD,1,12,0,1,real,DATASET_VCTK_BONAFIDE/test/p227_080.wav
+learn,2,DFADD,1,13,0,1,real,DATASET_VCTK_BONAFIDE/test/p227_181.wav
+learn,1,DFADD,1,14,0,1,real,DATASET_VCTK_BONAFIDE/test/p227_288.wav
+learn,2,DFADD,1,16,0,1,real,DATASET_VCTK_BONAFIDE/test/p228_092.wav
+learn,1,DFADD,1,17,0,1,real,DATASET_VCTK_BONAFIDE/test/p228_192.wav
+learn,2,DFADD,1,18,0,1,real,DATASET_VCTK_BONAFIDE/test/p228_294.wav
+learn,1,LibriSeVoc,1,0,0,0,diffwave,diffwave/8098_278278_000004_000000_gen.wav
+learn,2,LibriSeVoc,1,2,0,0,diffwave,diffwave/8629_261140_000007_000000_gen.wav
+learn,1,LibriSeVoc,1,6,0,1,real,gt/1743_142913_000020_000002.wav
+learn,2,LibriSeVoc,1,11,0,1,real,gt/3526_176651_000013_000010.wav
+learn,1,LibriSeVoc,1,16,0,1,real,gt/4680_16042_000020_000022.wav
+learn,2,LibriSeVoc,1,21,0,1,real,gt/6476_57446_000068_000003.wav
+learn,1,LibriSeVoc,3,2,0,0,melgan,melgan/696_93314_000001_000002_gen.wav
+learn,2,LibriSeVoc,3,6,0,0,melgan,melgan/8014_112602_000003_000005_gen.wav
+learn,1,LibriSeVoc,3,13,0,0,parallel_wave_gan,parallel_wave_gan/1926_147979_000005_000000_gen.wav
+learn,2,LibriSeVoc,3,20,0,0,parallel_wave_gan,parallel_wave_gan/40_121026_000031_000002_gen.wav
+learn,1,LibriSeVoc,5,4,0,0,wavegrad,wavegrad/5514_19192_000006_000000_gen.wav
+learn,2,LibriSeVoc,5,12,0,0,wavegrad,wavegrad/7800_283492_000042_000000_gen.wav
+learn,1,LibriSeVoc,5,18,0,0,wavenet,wavenet/1334_135589_000069_000000_gen.wav
+learn,2,LibriSeVoc,5,22,0,0,wavenet,wavenet/26_496_000026_000000_gen.wav
+learn,1,LibriSeVoc,7,6,0,0,wavernn,wavernn/3982_182255_000053_000000_gen.wav
+learn,2,LibriSeVoc,7,18,0,0,wavernn,wavernn/7511_102420_000018_000000_gen.wav
+learn,1,EmoSpoofTTS,1,2,0,0,StyleTTS2,StyleTTS2/0016/Angry/0016_000619t1.wav
+learn,2,EmoSpoofTTS,4,2,0,0,F5TTS,F5TTS/0015/Sad/0015_001103t2.wav
+learn,1,EmoSpoofTTS,7,1,0,0,CosyVoice,CosyVoice/0015/Happy/0015_000764t3.wav
+learn,2,EmoSpoofTTS,7,3,0,0,CosyVoice,CosyVoice/0017/Angry/0017_000656t3.wav
+test,0,InTheWild,1,0,0,0,fake,ITW_3973
+test,0,InTheWild,1,3,0,0,fake,ITW_4273
+test,0,InTheWild,1,6,0,0,fake,ITW_4573
+test,0,InTheWild,1,16,0,0,fake,ITW_5573
+test,0,InTheWild,1,25,0,0,fake,ITW_6473
+test,0,InTheWild,1,37,0,0,fake,ITW_7673
+test,0,InTheWild,3,2,0,0,fake,ITW_12119
+test,0,InTheWild,3,3,0,0,fake,ITW_12219
+test,0,InTheWild,3,10,0,0,fake,ITW_12919
+test,0,InTheWild,3,11,0,0,fake,ITW_13019
+test,0,InTheWild,3,14,0,0,fake,ITW_13319
+test,0,InTheWild,3,16,0,0,fake,ITW_13519
+test,0,InTheWild,3,19,0,0,fake,ITW_13819
+test,0,InTheWild,3,26,0,0,fake,ITW_14519
+test,0,InTheWild,3,30,0,0,fake,ITW_14919
+test,0,InTheWild,3,31,0,0,fake,ITW_15019
+test,0,InTheWild,3,33,0,0,fake,ITW_15219
+test,0,InTheWild,5,0,0,0,fake,ITW_19863
+test,0,InTheWild,5,2,0,0,fake,ITW_20063
+test,0,InTheWild,5,3,0,0,fake,ITW_20163
+test,0,InTheWild,5,10,0,0,fake,ITW_20863
+test,0,InTheWild,5,13,0,0,fake,ITW_21163
+test,0,InTheWild,5,14,0,0,fake,ITW_21263
+test,0,InTheWild,5,16,0,0,fake,ITW_21463
+test,0,InTheWild,5,22,0,0,fake,ITW_22063
+test,0,InTheWild,5,25,0,0,fake,ITW_22363
+test,0,InTheWild,5,30,0,0,fake,ITW_22863
+test,0,InTheWild,5,34,0,0,fake,ITW_23263
+test,0,InTheWild,1,2,0,1,real,ITW_4173
+test,0,InTheWild,1,5,0,1,real,ITW_4473
+test,0,InTheWild,1,8,0,1,real,ITW_4773
+test,0,InTheWild,1,10,0,1,real,ITW_4973
+test,0,InTheWild,1,11,0,1,real,ITW_5073
+test,0,InTheWild,1,13,0,1,real,ITW_5273
+test,0,InTheWild,1,14,0,1,real,ITW_5373
+test,0,InTheWild,1,17,0,1,real,ITW_5673
+test,0,InTheWild,1,19,0,1,real,ITW_5873
+test,0,InTheWild,1,20,0,1,real,ITW_5973
+test,0,InTheWild,1,22,0,1,real,ITW_6173
+test,0,InTheWild,1,23,0,1,real,ITW_6273
+test,0,InTheWild,1,26,0,1,real,ITW_6573
+test,0,InTheWild,1,28,0,1,real,ITW_6773
+test,0,InTheWild,1,30,0,1,real,ITW_6973
+test,0,InTheWild,1,31,0,1,real,ITW_7073
+test,0,InTheWild,1,33,0,1,real,ITW_7273
+test,0,InTheWild,1,34,0,1,real,ITW_7373
+test,0,InTheWild,1,36,0,1,real,ITW_7573
+test,0,InTheWild,1,39,0,1,real,ITW_7873
+test,0,InTheWild,3,0,0,1,real,ITW_11919
+test,0,InTheWild,3,5,0,1,real,ITW_12419
+test,0,InTheWild,3,6,0,1,real,ITW_12519
+test,0,InTheWild,3,8,0,1,real,ITW_12719
+test,0,InTheWild,3,13,0,1,real,ITW_13219
+test,0,InTheWild,3,17,0,1,real,ITW_13619
+test,0,InTheWild,3,20,0,1,real,ITW_13919
+test,0,InTheWild,3,22,0,1,real,ITW_14119
+test,0,InTheWild,3,23,0,1,real,ITW_14219
+test,0,InTheWild,3,25,0,1,real,ITW_14419
+test,0,InTheWild,3,28,0,1,real,ITW_14719
+test,0,InTheWild,3,34,0,1,real,ITW_15319
+test,0,InTheWild,3,36,0,1,real,ITW_15519
+test,0,InTheWild,3,37,0,1,real,ITW_15619
+test,0,InTheWild,3,39,0,1,real,ITW_15819
+test,0,InTheWild,5,5,0,1,real,ITW_20363
+test,0,InTheWild,5,6,0,1,real,ITW_20463
+test,0,InTheWild,5,8,0,1,real,ITW_20663
+test,0,InTheWild,5,11,0,1,real,ITW_20963
+test,0,InTheWild,5,17,0,1,real,ITW_21563
+test,0,InTheWild,5,19,0,1,real,ITW_21763
+test,0,InTheWild,5,20,0,1,real,ITW_21863
+test,0,InTheWild,5,23,0,1,real,ITW_22163
+test,0,InTheWild,5,26,0,1,real,ITW_22463
+test,0,InTheWild,5,28,0,1,real,ITW_22663
+test,0,InTheWild,5,31,0,1,real,ITW_22963
+test,0,InTheWild,5,33,0,1,real,ITW_23163
+test,0,InTheWild,5,36,0,1,real,ITW_23463
+test,0,InTheWild,5,37,0,1,real,ITW_23563
+test,0,InTheWild,5,39,0,1,real,ITW_23763
+test,0,ODSS,1,1,0,0,fastpitch-hifigan hifi-tts,fastpitch-hifigan/hifi-tts/92/scarletletter_09_hawthorne_0051.wav
+test,0,ODSS,1,3,0,0,fastpitch-hifigan hifi-tts,fastpitch-hifigan/hifi-tts/92/souloflondon_04_ford_0168.wav
+test,0,ODSS,1,6,0,0,fastpitch-hifigan hui-acg,fastpitch-hifigan/hui-acg/Bernd_Ungerer/tausend_und_eine_nacht_band_2_29_f000045.wav
+test,0,ODSS,1,10,0,0,fastpitch-hifigan hui-acg,fastpitch-hifigan/hui-acg/Eva_K/kleine_lord_version_2_09_f000066.wav
+test,0,ODSS,1,14,0,0,fastpitch-hifigan hui-acg,fastpitch-hifigan/hui-acg/Hokuspokus/die_acht_gesichter_am_biwasee_01_f000167.wav
+test,0,ODSS,1,17,0,0,fastpitch-hifigan hui-acg,fastpitch-hifigan/hui-acg/Hokuspokus/teufel_geister_daemonen_10_f000077.wav
+test,0,ODSS,1,21,0,0,fastpitch-hifigan hui-acg,fastpitch-hifigan/hui-acg/Karlsson/odysseus_08_f000158.wav
+test,0,ODSS,1,25,0,0,fastpitch-hifigan openslr-es,fastpitch-hifigan/openslr-es/arf_03034/arf_03034_01895407990.wav
+test,0,ODSS,1,27,0,0,fastpitch-hifigan openslr-es,fastpitch-hifigan/openslr-es/arf_09799/arf_09799_00254192379.wav
+test,0,ODSS,1,29,0,0,fastpitch-hifigan openslr-es,fastpitch-hifigan/openslr-es/arm_08784/arm_08784_01527482428.wav
+test,0,ODSS,1,31,0,0,fastpitch-hifigan openslr-es,fastpitch-hifigan/openslr-es/clf_08421/clf_08421_01459819273.wav
+test,0,ODSS,1,33,0,0,fastpitch-hifigan openslr-es,fastpitch-hifigan/openslr-es/clm_03034/clm_03034_00651924389.wav
+test,0,ODSS,3,1,0,1,real hifi-tts,natural/hifi-tts/6671/silentbattle_28_gibbs_0317.wav
+test,0,ODSS,3,3,0,1,real hifi-tts,natural/hifi-tts/9017/dartagnan01_28_dumas_0130.wav
+test,0,ODSS,3,5,0,1,real hifi-tts,natural/hifi-tts/9017/dartagnan03part1_101_dumas_0077.wav
+test,0,ODSS,3,8,0,1,real hifi-tts,natural/hifi-tts/9136/vanityfair_06_thackeray_0318.wav
+test,0,ODSS,3,10,0,1,real hifi-tts,natural/hifi-tts/9136/vanityfair_38_thackeray_0717.wav
+test,0,ODSS,3,12,0,1,real hifi-tts,natural/hifi-tts/92/beyondgoodandevil_05_nietzsche_0197.wav
+test,0,ODSS,3,14,0,1,real hifi-tts,natural/hifi-tts/92/secretagent_02_conrad_0905.wav
+test,0,ODSS,3,18,0,1,real hui-acg,natural/hui-acg/Bernd_Ungerer/tausend_und_eine_nacht_band_2_17_f000091.wav
+test,0,ODSS,3,20,0,1,real hui-acg,natural/hui-acg/Bernd_Ungerer/tausend_und_eine_nacht_band_3_31_f000011.wav
+test,0,ODSS,3,23,0,1,real hui-acg,natural/hui-acg/Eva_K/toten_seelen_04_f000116.wav
+test,0,ODSS,3,26,0,1,real hui-acg,natural/hui-acg/Hokuspokus/deutsche_literaturgeschichte_03_f000059.wav
+test,0,ODSS,3,28,0,1,real hui-acg,natural/hui-acg/Hokuspokus/geheimnis_der_alten_mamsell_16_f000108.wav
+test,0,ODSS,3,31,0,1,real hui-acg,natural/hui-acg/Karlsson/dschinnistan_03_f000124.wav
+test,0,ODSS,3,33,0,1,real hui-acg,natural/hui-acg/Karlsson/odysseus_06_f000049.wav
+test,0,ODSS,4,3,0,1,real openslr-es,natural/openslr-es/arf_02436/arf_02436_00900574833.wav
+test,0,ODSS,4,6,0,1,real openslr-es,natural/openslr-es/arm_02484/arm_02484_00854790812.wav
+test,0,ODSS,4,9,0,1,real openslr-es,natural/openslr-es/clf_07049/clf_07049_01022689174.wav
+test,0,ODSS,4,13,0,1,real openslr-es,natural/openslr-es/clm_08421/clm_08421_01213685389.wav
+test,0,ODSS,4,16,0,1,real openslr-es,natural/openslr-es/com_00610/com_00610_00624270481.wav
+test,0,ODSS,4,19,0,1,real openslr-es,natural/openslr-es/pem_00610/pem_00610_00073186648.wav
+test,0,ODSS,4,22,0,1,real openslr-es,natural/openslr-es/vef_06136/vef_06136_02026689430.wav
+test,0,ODSS,6,1,0,0,vits hui-acg,vits/hui-acg/Eva_K/kleine_lord_version_2_11_f000094.wav
+test,0,ODSS,6,4,0,0,vits hui-acg,vits/hui-acg/Eva_K/verkaufte_grossmutter_16_f000096.wav
+test,0,ODSS,6,7,0,0,vits hui-acg,vits/hui-acg/Hokuspokus/schatzgraeber_06_f000005.wav
+test,0,ODSS,6,9,0,0,vits hui-acg,vits/hui-acg/Hokuspokus/verkaufte_grossmutter_18_f000022.wav
+test,0,ODSS,6,12,0,0,vits hui-acg,vits/hui-acg/Karlsson/odysseus_12_f000121.wav
+test,0,ODSS,6,16,0,0,vits openslr-es,vits/openslr-es/arf_04310/arf_04310_00435425281.wav
+test,0,ODSS,6,20,0,0,vits openslr-es,vits/openslr-es/arm_09334/arm_09334_01900002921.wav
+test,0,ODSS,6,24,0,0,vits openslr-es,vits/openslr-es/clm_03349/clm_03349_00966474123.wav
+test,0,ODSS,6,28,0,0,vits openslr-es,vits/openslr-es/cof_09697/cof_09697_01055149581.wav
+test,0,ODSS,6,32,0,0,vits openslr-es,vits/openslr-es/pem_03034/pem_03034_01555778251.wav
+test,0,DeepVoice,0,0,0,0,FAKE,FAKE/Obama-to-Biden_frag0.wav
+test,0,DeepVoice,0,2,0,0,FAKE,FAKE/Obama-to-Trump_frag96.wav
+test,0,DeepVoice,0,4,0,0,FAKE,FAKE/biden-to-Trump_frag97.wav
+test,0,DeepVoice,0,6,0,0,FAKE,FAKE/biden-to-margot_frag97.wav
+test,0,DeepVoice,0,8,0,0,FAKE,FAKE/biden-to-ryan_frag97.wav
+test,0,DeepVoice,0,10,0,0,FAKE,FAKE/linus-to-biden_frag92.wav
+test,0,DeepVoice,0,12,0,0,FAKE,FAKE/linus-to-obama_frag13.wav
+test,0,DeepVoice,0,14,0,0,FAKE,FAKE/linus-to-taylor_frag2.wav
+test,0,DeepVoice,0,16,0,0,FAKE,FAKE/margot-to-linus_frag2.wav
+test,0,DeepVoice,0,18,0,0,FAKE,FAKE/musk-to-linus_frag27.wav
+test,0,DeepVoice,0,20,0,0,FAKE,FAKE/musk-to-obama_frag23.wav
+test,0,DeepVoice,0,22,0,0,FAKE,FAKE/musk-to-taylor_frag18.wav
+test,0,DeepVoice,0,23,0,0,FAKE,FAKE/musk-to-trump_frag15.wav
+test,0,DeepVoice,0,25,0,0,FAKE,FAKE/obama-to-margot_frag11.wav
+test,0,DeepVoice,1,1,0,0,FAKE,FAKE/obama-to-musk_frag33.wav
+test,0,DeepVoice,1,3,0,0,FAKE,FAKE/obama-to-taylor_frag31.wav
+test,0,DeepVoice,1,5,0,0,FAKE,FAKE/taylor-to-biden_frag2.wav
+test,0,DeepVoice,1,7,0,0,FAKE,FAKE/taylor-to-margot_frag19.wav
+test,0,DeepVoice,1,9,0,0,FAKE,FAKE/taylor-to-obama_frag19.wav
+test,0,DeepVoice,1,11,0,0,FAKE,FAKE/taylor-to-trump_frag16.wav
+test,0,DeepVoice,1,13,0,0,FAKE,FAKE/trump-to-Obama_frag13.wav
+test,0,DeepVoice,1,15,0,0,FAKE,FAKE/trump-to-margot_frag12.wav
+test,0,DeepVoice,1,17,0,0,FAKE,FAKE/trump-to-musk_frag99.wav
+test,0,DeepVoice,1,19,0.0,1,real,REAL/biden-original_frag10.wav
+test,0,DeepVoice,1,19,0.333,1,real,REAL/biden-original_frag10.wav and following
+test,0,DeepVoice,1,19,0.667,1,real,REAL/biden-original_frag10.wav and following
+test,0,DeepVoice,1,20,0.0,1,real,REAL/linus-original_frag1.wav
+test,0,DeepVoice,1,20,0.333,1,real,REAL/linus-original_frag1.wav and following
+test,0,DeepVoice,1,20,0.667,1,real,REAL/linus-original_frag1.wav and following
+test,0,DeepVoice,1,21,0.0,1,real,REAL/margot-original_frag14.wav
+test,0,DeepVoice,1,21,0.333,1,real,REAL/margot-original_frag14.wav and following
+test,0,DeepVoice,1,21,0.667,1,real,REAL/margot-original_frag14.wav and following
+test,0,DeepVoice,1,22,0.0,1,real,REAL/musk-original_frag9.wav
+test,0,DeepVoice,1,22,0.333,1,real,REAL/musk-original_frag9.wav and following
+test,0,DeepVoice,1,22,0.667,1,real,REAL/musk-original_frag9.wav and following
+test,0,DeepVoice,1,23,0.0,1,real,REAL/obama-original_frag9.wav
+test,0,DeepVoice,1,23,0.333,1,real,REAL/obama-original_frag9.wav and following
+test,0,DeepVoice,1,23,0.667,1,real,REAL/obama-original_frag9.wav and following
+test,0,DeepVoice,1,24,0.0,1,real,REAL/taylor-original_frag77.wav
+test,0,DeepVoice,1,24,0.333,1,real,REAL/taylor-original_frag77.wav and following
+test,0,DeepVoice,1,24,0.667,1,real,REAL/taylor-original_frag77.wav and following
+test,0,DeepVoice,1,25,0.0,1,real,REAL/trump-original_frag76.wav
+test,0,DeepVoice,1,25,0.333,1,real,REAL/trump-original_frag76.wav and following
+test,0,DeepVoice,1,25,0.667,1,real,REAL/trump-original_frag76.wav and following

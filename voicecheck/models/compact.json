@@ -1,0 +1,26 @@
+{
+  "name": "Compact",
+  "source": "https://huggingface.co/Systran/faster-whisper-base",
+  "license": "MIT",
+  "note": "first layer of the ear of Whisper base, with decisions trained in this project; see docs/REPORT.md",
+  "samples": 64600,
+  "real_above": 0.65,
+  "synthetic_below": -1.32,
+  "early": [
+    [1, 2.06, -5.74],
+    [2, 2.06, -3.31],
+    [3, 1.36, -2.11],
+    [6, 0.65, -1.32]
+  ],
+  "measured": {
+    "date": "2026-12-25",
+    "eer_percent": 10.4,
+    "unknown_engine_percent": 25.1,
+    "real_voices": 27,
+    "synthetic_voices": 47,
+    "conditions": 12,
+    "reliable": true,
+    "recent_percent": 23,
+    "accused_percent": 7
+  }
+}

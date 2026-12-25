@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If this project helps your work, please cite it as below."
+type: software
+title: "Is this voice real? Real-time detection of synthetic voices on one laptop"
+abstract: >-
+  A voice deepfake detector that answers while the voice is still speaking, runs on a personal computer, learns new
+  synthetic voices on the spot, and is measured on voices of 2025 and 2026 with rules written before each examination.
+authors:
+  - family-names: Hadded
+    given-names: Amen Allah
+repository-code: "https://github.com/amen-hadded/is-this-voice-real"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-25"
+keywords:
+  - voice deepfake detection
+  - synthetic speech detection
+  - anti-spoofing
+  - real time

@@ -1,0 +1,27 @@
+{
+  "name": "Large",
+  "adds": ["compact"],
+  "source": "https://huggingface.co/mo-thecreator/Deepfake-audio-detection",
+  "license": "Apache-2.0",
+  "note": "the compact model, and the first layers of the public network above with decisions trained in this project; see docs/REPORT.md",
+  "samples": 64600,
+  "real_above": 1.03,
+  "synthetic_below": -1.91,
+  "early": [
+    [1, 2.68, -11.16],
+    [2, 2.48, -7.6],
+    [3, 2.11, -4.24],
+    [6, 1.03, -1.91]
+  ],
+  "measured": {
+    "date": "2026-12-25",
+    "eer_percent": 8.7,
+    "unknown_engine_percent": 22.0,
+    "real_voices": 27,
+    "synthetic_voices": 47,
+    "conditions": 12,
+    "reliable": true,
+    "recent_percent": 26,
+    "accused_percent": 11
+  }
+}
