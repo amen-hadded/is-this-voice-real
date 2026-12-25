@@ -28,7 +28,7 @@ The tests that need the best models or PyTorch are skipped when these are absent
 
 ## Publish the large models
 
-XL and Max are built, checked and published by GitHub when a tag that begins with `models-` arrives. Their sizes and fingerprints then go into `voicecheck/models/release.json`.
+XL and Max are built and checked by GitHub, in the workflow "Models". Started by hand, it shows their sizes and their fingerprints, which go into `voicecheck/models/release.json`. A tag that begins with `models-` then builds them again, and publishes them only if they are the same files, to the last bit.
 
 ```bash
 git tag models-2 && git push origin models-2

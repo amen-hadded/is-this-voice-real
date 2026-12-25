@@ -68,28 +68,45 @@ def tables(layer: int | None = None) -> dict:
 def spectrum() -> tuple[np.ndarray, np.ndarray]:
     """What turns 25 ms of sound into 80 bands, as the Kaldi toolkit does: (514 filters of 400 samples, 257 x 80 weights).
 
-    Removing the mean, reinforcing the treble, the window and the Fourier transform are one product of matrices.
+    Removing the mean, reinforcing the treble, the window and the Fourier transform make one filter. The cosines and the
+    logarithms come from mpmath, which PyTorch brings along: with those of the system, or with a product of matrices, the
+    last digit depends on the computer, and the file of the model must be the same everywhere.
     """
-    size, n = 400, 512
-    x = np.eye(size) - 1 / size
-    x = x - 0.97 * np.concatenate([x[:1], x[:-1]])
-    x *= ((0.5 - 0.5 * np.cos(2 * np.pi * np.arange(size) / (size - 1))) ** 0.85)[:, None]
-    waves = np.exp(-2j * np.pi * np.outer(np.arange(n // 2 + 1), np.arange(size)) / n) @ x
-    mel = lambda f: 1127 * np.log(1 + f / 700)  # noqa: E731
-    edges, at = np.linspace(mel(20), mel(RATE / 2), 82), mel(np.arange(n // 2) * RATE / n)[:, None]
+    from math import fsum
+
+    from mpmath import mp
+
+    size, n, treble = 400, 512, 0.97
+    with mp.workdps(30):
+        turn = np.array([float(mp.cospi(mp.mpf(2 * i) / n)) for i in range(n)])
+        window = np.array([float(mp.sinpi(mp.mpf(i) / (size - 1)) ** mp.mpf("1.7")) for i in range(size)])
+        mel = [float(1127 * mp.log(1 + f / 700)) for f in (mp.mpf(20), mp.mpf(RATE) / 2, *(mp.mpf(i * RATE) / n for i in range(n // 2)))]
+    angle = np.outer(np.arange(n // 2 + 1), np.arange(size))
+    waves = np.concatenate([turn[angle % n], turn[(angle + n // 4) % n]]) * window  # the cosine, then the opposite of the sine
+    mean = np.array([fsum(row) for row in waves])[:, None] * (1 - treble) / size
+    waves[:, 0] *= 1 - treble
+    waves[:, :-1] -= treble * waves[:, 1:]
+    edges, at = mel[0] + (mel[1] - mel[0]) * (np.arange(82) / 81), np.array(mel[2:])[:, None]
     up, down = (at - edges[:-2]) / (edges[1:-1] - edges[:-2]), (edges[2:] - at) / (edges[2:] - edges[1:-1])
-    waves = np.concatenate([waves.real, waves.imag])
-    waves[np.abs(waves) < 1e-12] = 0  # what should be zero, and depends on the processor: the file is then the same everywhere
-    return waves.astype(np.float32), np.pad(np.minimum(up, down).clip(0), ((0, 1), (0, 0))).astype(np.float32)
+    return (waves - mean).astype(np.float32), np.pad(np.minimum(up, down).clip(0), ((0, 1), (0, 0))).astype(np.float32)
 
 
 def rumble() -> np.ndarray:
     """The filter that removes what is below 20 Hz without delay, as one list of numbers: a Butterworth of order 2, forward then backward."""
-    from scipy.signal import butter, sosfiltfilt
+    from mpmath import mp
 
-    x = np.zeros(4 * REACH + 1)
-    x[2 * REACH] = 1
-    return sosfiltfilt(butter(2, 20.0, btype="highpass", fs=RATE, output="sos"), x)[REACH : 3 * REACH + 1].astype(np.float32)
+    with mp.workdps(30):
+        k = mp.tan(mp.pi * 20 / RATE)
+        low = 1 + mp.sqrt(2) * k + k * k
+        gain, one, two = float(1 / low), float(2 * (k * k - 1) / low), float((1 - mp.sqrt(2) * k + k * k) / low)
+    x = [0.0] * (4 * REACH + 1)
+    x[2 * REACH] = 1.0
+    for _ in ("forward", "backward"):
+        y = [0.0, 0.0]
+        for older, old, now in zip([0.0, 0.0, *x], [0.0, *x], x):
+            y.append(gain * (now - 2 * old + older) - one * y[-1] - two * y[-2])
+        x = y[:1:-1]
+    return np.array(x[REACH : 3 * REACH + 1], np.float32)
 
 
 def front():

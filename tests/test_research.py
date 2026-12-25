@@ -585,6 +585,26 @@ def test_a_slow_ear_hears_some_windows_and_adds_what_it_says_to_xl(small_study, 
     assert evaluate.limits("max, all engines")["synthetic_below"] < evaluate.limits("max, all engines")["real_above"]
 
 
+def test_the_ear_of_max_starts_from_the_same_numbers_everywhere():
+    """They are computed again on each computer, and the file of the model must be the same to the last bit."""
+    pytest.importorskip("mpmath")
+    signal = pytest.importorskip("scipy.signal")
+    import hashlib
+
+    import pellav2
+
+    (waves, bands), high = pellav2.spectrum(), pellav2.rumble()
+    sound = np.random.default_rng(3).normal(5, 1, 400)
+    x = sound - sound.mean()
+    x = (x - 0.97 * np.concatenate([x[:1], x[:-1]])) * (0.5 - 0.5 * np.cos(2 * np.pi * np.arange(400) / 399)) ** 0.85
+    usual = np.fft.rfft(x, 512)
+    assert np.abs(waves @ sound - np.concatenate([usual.real, usual.imag])).max() < 1e-4
+    assert np.allclose(bands[4:245].sum(1), 1) and bands.min() == 0
+    pulse = np.eye(1, 6401, 3200)[0]
+    assert np.abs(high - signal.sosfiltfilt(signal.butter(2, 20.0, btype="highpass", fs=16000, output="sos"), pulse)[1600:4801]).max() < 1e-7
+    assert [hashlib.sha256(table.tobytes()).hexdigest()[:12] for table in (waves, bands, high)] == ["b615581616ef", "1ce32af4bdc3", "58f2944dafb2"]
+
+
 def test_the_parts_of_the_second_ear_are_joined_in_one_file(tmp_path, monkeypatch):
     onnx = pytest.importorskip("onnx")
     import onnxruntime

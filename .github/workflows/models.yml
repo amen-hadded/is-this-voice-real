@@ -36,6 +36,7 @@ jobs:
           cd ~/voicecheck-data/models
           sha256sum max.onnx xl.onnx | tee SHA256SUMS
           stat --format "%s  %n" max.onnx xl.onnx | tee sizes
+          sha256sum ../pellav2/*.onnx
       - name: Check the scores, and the parts of the study that need PyTorch
         run: python -m pytest -rs
       - name: They must be the files that the application expects
