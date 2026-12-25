@@ -78,7 +78,9 @@ def spectrum() -> tuple[np.ndarray, np.ndarray]:
     mel = lambda f: 1127 * np.log(1 + f / 700)  # noqa: E731
     edges, at = np.linspace(mel(20), mel(RATE / 2), 82), mel(np.arange(n // 2) * RATE / n)[:, None]
     up, down = (at - edges[:-2]) / (edges[1:-1] - edges[:-2]), (edges[2:] - at) / (edges[2:] - edges[1:-1])
-    return np.concatenate([waves.real, waves.imag]).astype(np.float32), np.pad(np.minimum(up, down).clip(0), ((0, 1), (0, 0))).astype(np.float32)
+    waves = np.concatenate([waves.real, waves.imag])
+    waves[np.abs(waves) < 1e-12] = 0  # what should be zero, and depends on the processor: the file is then the same everywhere
+    return waves.astype(np.float32), np.pad(np.minimum(up, down).clip(0), ((0, 1), (0, 0))).astype(np.float32)
 
 
 def rumble() -> np.ndarray:
