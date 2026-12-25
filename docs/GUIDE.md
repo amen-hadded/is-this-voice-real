@@ -122,6 +122,8 @@ pip install torch transformers onnx requests
 python tools/build_large.py max --download   # the beginning of XLS-R, 76 MB, and of Pellav2, 147 MB
 ```
 
+With the versions that the workflow names, these are the same files to the last bit, on Windows and on Linux.
+
 ## How it decides
 
 ![From the sound to the answer](how.png)
